@@ -110,3 +110,21 @@ screenshots/           صور من الاختبار على مقاس موبايل
 - نسخة واحدة بس (مفيش Redis adapter).
 - اللعبة كلها لسه نوع واحد (تحدي المعرفة) وملفها لوحده في `server.js`؛ أنواع ألعاب تانية مؤجلة لبعد كده.
 - بنك الأسئلة ٢٤٠ سؤال (٤٠ × ٦ فئات)، والجولة بحد أقصى ١٠ أسئلة.
+
+## النشر على Cloudflare Workers (مجاني، من غير كارت)
+
+اللعبة شغالة على Cloudflare Workers + Durable Object لكل أوضة، من غير Socket.IO.
+الواجهة نفسها ما اتغيرتش: `public/app.js` بيستخدم WebSocket عادي لو `io` مش موجود،
+وبيرجع لـ Socket.IO لو السيرفر المحلي شغال.
+
+```bash
+npm install
+npx wrangler deploy      # بعد ما تحط CLOUDFLARE_API_TOKEN أو CLOUDFLARE_API_KEY + CLOUDFLARE_EMAIL
+```
+
+- `worker/index.js`: الـ Worker (ملفات static + `POST /api/room` + `/ws`) والـ `Room` Durable Object
+  (نفس قواعد اللعبة: ١٠ كراسي، سقف ١٠ أسئلة، خلط الخيارات، النقط، الاستئناف بعد الانقطاع ٩٠ ثانية).
+- المؤقتات كلها على `storage.setAlarm` عشان تشتغل مع الـ WebSocket Hibernation API.
+- `wrangler.jsonc` فيه `new_sqlite_classes` (مطلوب للـ Durable Objects على الخطة المجانية).
+
+> **مؤجل بقرار من صاحب المشروع:** مفيش registry أو settings-schema abstraction لأنواع ألعاب تانية دلوقتي.

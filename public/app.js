@@ -5,7 +5,83 @@
   const $ = (id) => document.getElementById(id);
   const LETTERS = ['أ', 'ب', 'ج', 'د'];
 
-  const socket = io();
+  // ---- transport
+  // On Cloudflare Workers there is no Socket.IO: same events, plain WebSocket.
+  function makeNet() {
+    const handlers = {};
+    let ws = null;
+    let wanted = null;
+    let ready = false;
+    let seq = 0;
+    const pending = {};
+
+    const net = {
+      on(ev, fn) {
+        (handlers[ev] = handlers[ev] || []).push(fn);
+        return net;
+      },
+      fire(ev, arg) {
+        (handlers[ev] || []).forEach((fn) => {
+          try { fn(arg); } catch (e) { console.error(e); }
+        });
+      },
+      open(code) {
+        code = String(code || '').toUpperCase();
+        if (ws && wanted === code && (ws.readyState === 0 || ws.readyState === 1)) return;
+        if (ws) { try { ws.close(); } catch (e) {} }
+        wanted = code;
+        ready = false;
+        const proto = location.protocol === 'https:' ? 'wss:' : 'ws:';
+        ws = new WebSocket(proto + '//' + location.host + '/ws?code=' + encodeURIComponent(code));
+        ws.onopen = () => { ready = true; net.fire('connect'); };
+        ws.onclose = () => { if (ready) { ready = false; net.fire('disconnect'); } else { ready = false; net.fire('disconnect'); } };
+        ws.onerror = () => {};
+        ws.onmessage = (ev) => {
+          let m;
+          try { m = JSON.parse(ev.data); } catch (e) { return; }
+          if (m.e === 'state') net.fire('state', m.d);
+          else if (m.e === 'app:error') net.fire('app:error', m.d);
+          else if (m.e === 'ack') {
+            const cb = pending[m.id];
+            delete pending[m.id];
+            if (cb) cb(m.d);
+          }
+        };
+      },
+      raw(ev, data, ack) {
+        const id = ack ? ++seq : null;
+        if (id) pending[id] = ack;
+        const frame = JSON.stringify({ e: ev, d: data || {}, id: id });
+        if (ready && ws && ws.readyState === 1) { ws.send(frame); return; }
+        let tries = 0;
+        const timer = setInterval(() => {
+          tries += 1;
+          if (ready && ws && ws.readyState === 1) { clearInterval(timer); ws.send(frame); }
+          else if (tries > 150) clearInterval(timer);
+        }, 40);
+      },
+      emit(ev, data, ack) {
+        if (typeof data === 'function') { ack = data; data = {}; }
+        if (ev === 'room:create') {
+          fetch('/api/room', { method: 'POST' })
+            .then((r) => r.json())
+            .then((j) => {
+              if (!j || !j.code) { if (ack) ack({ ok: false, message: 'مش قادر أعمل أوضة، جرب تاني' }); return; }
+              net.open(j.code);
+              net.raw('room:create', Object.assign({}, data, { code: j.code }), ack);
+            })
+            .catch(() => { if (ack) ack({ ok: false, message: 'مش قادر أعمل أوضة، جرب تاني' }); });
+          return net;
+        }
+        if ((ev === 'room:join' || ev === 'room:rejoin') && data && data.code) net.open(data.code);
+        net.raw(ev, data, ack);
+        return net;
+      },
+    };
+    return net;
+  }
+
+  const socket = (typeof window.io === 'function') ? window.io() : makeNet();
 
   let state = null;
   let offset = 0;

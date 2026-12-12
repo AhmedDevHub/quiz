@@ -19,6 +19,7 @@
     "socket.io": "^4.8.1"
   },
   "devDependencies": {
-    "socket.io-client": "^4.8.4"
+    "socket.io-client": "^4.8.4",
+    "wrangler": "^4.173.1"
   }
 }
