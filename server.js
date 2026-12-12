@@ -19,7 +19,7 @@ const CATEGORY_IDS = bank.categories.map((c) => c.id);
 const POOL = new Map(CATEGORY_IDS.map((id) => [id, bank.questions.filter((q) => q.category === id)]));
 
 const DEFAULT_SETTINGS = { category: 'mixed', count: 10, seconds: 20 };
-const LIMITS = { minCount: 5, maxCount: 20, minSeconds: 10, maxSeconds: 60 };
+const LIMITS = { minCount: 1, maxCount: 10, minSeconds: 10, maxSeconds: 60 };
 
 /** @type {Map<string, Room>} */
 const rooms = new Map();
@@ -60,8 +60,16 @@ function cleanName(raw) {
   return name.slice(0, 18);
 }
 
+function shuffleOptions(q) {
+  const order = shuffle(q.options.map((_, i) => i));
+  return Object.assign({}, q, {
+    options: order.map((i) => q.options[i]),
+    answer: order.indexOf(q.answer),
+  });
+}
+
 function pickQuestions(category, count) {
-  const n = Math.min(count, 60);
+  const n = Math.min(count, LIMITS.maxCount);
   if (category === 'mixed') {
     // round-robin across categories so a mixed game is varied
     const decks = shuffle(CATEGORY_IDS).map((id) => shuffle(POOL.get(id)));
@@ -79,9 +87,9 @@ function pickQuestions(category, count) {
       if (!added) break;
       i++;
     }
-    return shuffle(out);
+    return shuffle(out).map(shuffleOptions);
   }
-  return shuffle(POOL.get(category) || []).slice(0, n);
+  return shuffle(POOL.get(category) || []).slice(0, n).map(shuffleOptions);
 }
 
 function publicState(room, playerId) {
@@ -114,7 +122,7 @@ function publicState(room, playerId) {
           bank.categories.map((c) => ({ value: c.id, label: c.name }))
         ),
       },
-      { key: 'count', type: 'number', label: 'عدد الأسئلة', min: LIMITS.minCount, max: LIMITS.maxCount, step: 5, unit: 'سؤال' },
+      { key: 'count', type: 'number', label: 'عدد الأسئلة', min: LIMITS.minCount, max: LIMITS.maxCount, step: 1, unit: 'سؤال' },
       { key: 'seconds', type: 'number', label: 'وقت السؤال', min: LIMITS.minSeconds, max: LIMITS.maxSeconds, step: 5, unit: 'ثانية' },
     ],
     categories: bank.categories.map((c) => ({ id: c.id, name: c.name, icon: c.icon })),
@@ -504,4 +512,4 @@ server.listen(PORT, () => {
   console.log(`question bank: ${bank.questions.length} questions in ${bank.categories.length} categories`);
 });
 
-module.exports = { app, server, io, rooms };
+module.exports = { app, server, io, rooms, __test: { pickQuestions, shuffleOptions } };

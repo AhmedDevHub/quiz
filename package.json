@@ -11,7 +11,8 @@
     "start": "node server.js",
     "check-questions": "node scripts/check-questions.js",
     "verify-facts": "node scripts/verify-facts.js",
-    "test:play": "node test/play.js"
+    "test:play": "node test/play.js",
+    "test:deck": "node test/deck.js"
   },
   "dependencies": {
     "express": "^4.19.2",

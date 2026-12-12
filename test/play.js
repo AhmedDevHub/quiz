@@ -16,8 +16,17 @@ const bank = require('../data/questions.json');
 const PORT = process.env.PORT || 3000;
 const URL = `http://localhost:${PORT}`;
 
-const answersById = new Map(bank.questions.map((q) => [q.id, q.answer]));
-const wrongOf = (id) => (answersById.get(id) + 1) % 4;
+const byId = new Map(bank.questions.map((q) => [q.id, q]));
+
+// الاختيارات بتتخلط كل جولة، فبنلاقي مكان الإجابة الصح بالنص مش بالرقم
+function correctIndex(st) {
+  const served = st.question;
+  const orig = byId.get(served.id);
+  return served.options.indexOf(orig.options[orig.answer]);
+}
+function wrongIndex(st) {
+  return (correctIndex(st) + 1) % 4;
+}
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let failures = 0;
@@ -135,11 +144,11 @@ function emit(sock, ev, payload, timeout = 8000) {
   // جولة 1: الاتنين صح، أحمد أسرع
   {
     const id = A.state.question.id;
-    A.emit('room:answer', { index: A.state.index, option: answersById.get(id) });
+    A.emit('room:answer', { index: A.state.index, option: correctIndex(A.state) });
     await sleep(700);
-    B.emit('room:answer', { index: B.state.index, option: answersById.get(id) });
+    B.emit('room:answer', { index: B.state.index, option: correctIndex(A.state) });
     // إجابة تانية من أحمد بعد ما قفل = مرفوضة/متجاهلة
-    A.emit('room:answer', { index: A.state.index, option: wrongOf(id) });
+    A.emit('room:answer', { index: A.state.index, option: wrongIndex(A.state) });
     const rev = await waitFor(A, (s) => s.phase === 'reveal', 'reveal 1');
     ok(rev.question.answer !== null, 'الإجابة اتكشفت بعد قفل الجولة');
     const ra = rev.lastRound.results.find((r) => r.name === 'أحمد');
@@ -147,7 +156,7 @@ function emit(sock, ev, payload, timeout = 8000) {
     ok(ra.correct && rb.correct, 'الاتنين إجابتهم صح');
     ok(ra.points > rb.points, `الأسرع خد نقط أكتر (${ra.points} > ${rb.points})`);
     ok(ra.points <= 1000 && rb.points >= 500, 'النقط في نطاق 500–1000');
-    ok(ra.option === answersById.get(id), 'الإجابة المقفولة هي الأولى بس');
+    ok(ra.option === correctIndex(rev), 'الإجابة المقفولة هي الأولى بس');
     expected.push({ a: ra.points, b: rb.points });
     rounds++;
   }
@@ -156,8 +165,8 @@ function emit(sock, ev, payload, timeout = 8000) {
   {
     await waitFor(A, (s) => s.phase === 'question' && s.index === 1, 'q2');
     const id = A.state.question.id;
-    A.emit('room:answer', { index: 1, option: wrongOf(id) });
-    B.emit('room:answer', { index: 1, option: answersById.get(id) });
+    A.emit('room:answer', { index: 1, option: wrongIndex(A.state) });
+    B.emit('room:answer', { index: 1, option: correctIndex(A.state) });
     const rev = await waitFor(A, (s) => s.phase === 'reveal' && s.index === 1, 'reveal 2');
     const ra = rev.lastRound.results.find((r) => r.name === 'أحمد');
     const rb = rev.lastRound.results.find((r) => r.name === 'منة');
@@ -186,8 +195,8 @@ function emit(sock, ev, payload, timeout = 8000) {
   for (const idx of [2, 3]) {
     await waitFor(A, (s) => s.phase === 'question' && s.index === idx, `q${idx + 1}`);
     const id = A.state.question.id;
-    A.emit('room:answer', { index: idx, option: answersById.get(id) });
-    B2.emit('room:answer', { index: idx, option: wrongOf(id) });
+    A.emit('room:answer', { index: idx, option: correctIndex(A.state) });
+    B2.emit('room:answer', { index: idx, option: wrongIndex(A.state) });
     const rev = await waitFor(A, (s) => s.phase === 'reveal' && s.index === idx, `reveal ${idx + 1}`);
     const ra = rev.lastRound.results.find((r) => r.name === 'أحمد');
     const rb = rev.lastRound.results.find((r) => r.name === 'منة');
@@ -200,8 +209,8 @@ function emit(sock, ev, payload, timeout = 8000) {
     const idx = 4;
     await waitFor(A, (s) => s.phase === 'question' && s.index === idx, 'q5');
     const id = A.state.question.id;
-    A.emit('room:answer', { index: idx, option: answersById.get(id) });
-    B2.emit('room:answer', { index: idx, option: answersById.get(id) });
+    A.emit('room:answer', { index: idx, option: correctIndex(A.state) });
+    B2.emit('room:answer', { index: idx, option: correctIndex(A.state) });
     const rev = await waitFor(A, (s) => s.phase === 'reveal' && s.index === idx, 'reveal 5', 15000);
     const ra = rev.lastRound.results.find((r) => r.name === 'أحمد');
     const rb = rev.lastRound.results.find((r) => r.name === 'منة');

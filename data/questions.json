@@ -5,7 +5,7 @@
   "categories": [
     {
       "id": "movies",
-      "name": "أفلام",
+      "name": "سينما مصرية",
       "icon": "🎬"
     },
     {
@@ -36,604 +36,1204 @@
   ],
   "questions": [
     {
-      "id": "movies-001",
-      "category": "movies",
-      "q": "مين اللي أخرج فيلم Inception؟",
+      "id": "animals-001",
+      "category": "animals",
+      "q": "إيه أكبر حيوان عايش على الأرض؟",
       "options": [
-        "كوينتن تارانتينو",
-        "مارتن سكورسيزي",
-        "كريستوفر نولان",
-        "ستيفن سبيلبرج"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Inception",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Inception",
-      "check": "directed by Christopher Nolan"
-    },
-    {
-      "id": "movies-002",
-      "category": "movies",
-      "q": "مين مخرج فيلم Titanic (1997)؟",
-      "options": [
-        "مايكل باي",
-        "بيتر جاكسون",
-        "جيمس كاميرون",
-        "ريدلي سكوت"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Titanic_(1997_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Titanic (1997 film)",
-      "check": "James Cameron"
-    },
-    {
-      "id": "movies-003",
-      "category": "movies",
-      "q": "مين مخرج فيلم The Godfather؟",
-      "options": [
-        "سيرجيو ليوني",
-        "فرانسيس فورد كوبولا",
-        "برايان دي بالما",
-        "مارتن سكورسيزي"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/The_Godfather",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Godfather",
-      "check": "Francis Ford Coppola"
-    },
-    {
-      "id": "movies-004",
-      "category": "movies",
-      "q": "مين الممثل اللي لعب دور Forrest Gump؟",
-      "options": [
-        "براد بيت",
-        "كيفن كوستنر",
-        "توم هانكس",
-        "توم كروز"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Forrest_Gump",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Forrest Gump",
-      "check": "Tom Hanks"
-    },
-    {
-      "id": "movies-005",
-      "category": "movies",
-      "q": "فيلم Parasite (2019) من أنهي دولة؟",
-      "options": [
-        "كوريا الجنوبية",
-        "الصين",
-        "اليابان",
-        "تايلاند"
+        "الحوت الأزرق",
+        "الفيل الإفريقي",
+        "القرش الأبيض",
+        "الزرافة"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Parasite (2019 film)",
-      "check": "South Korea"
+      "source": "https://en.wikipedia.org/wiki/Blue_whale",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Blue whale",
+      "check": "largest animal"
     },
     {
-      "id": "movies-006",
-      "category": "movies",
-      "q": "أول فيلم رسوم متحركة طويل عملته ديزني كان إيه؟",
+      "id": "animals-002",
+      "category": "animals",
+      "q": "إيه أسرع حيوان بري؟",
       "options": [
-        "بامبي",
-        "سنو وايت والأقزام السبعة",
-        "بينوكيو",
-        "سندريلا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Snow_White_and_the_Seven_Dwarfs_(1937_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Snow White and the Seven Dwarfs (1937 film)",
-      "check": "Walt Disney Productions"
-    },
-    {
-      "id": "movies-007",
-      "category": "movies",
-      "q": "مين مخرج فيلم Jaws (1975)؟",
-      "options": [
-        "برايان دي بالما",
-        "جون كاربنتر",
-        "ستيفن سبيلبرج",
-        "جورج لوكاس"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Jaws (film)",
-      "check": "Steven Spielberg"
-    },
-    {
-      "id": "movies-008",
-      "category": "movies",
-      "q": "مين مخرج فيلم Avatar (2009)؟",
-      "options": [
-        "بيتر جاكسون",
-        "جيمس كاميرون",
-        "ريدلي سكوت",
-        "كريستوفر نولان"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Avatar_(2009_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Avatar (2009 film)",
-      "check": "James Cameron"
-    },
-    {
-      "id": "movies-009",
-      "category": "movies",
-      "q": "سلسلة أفلام Harry Potter مبنية على روايات مين؟",
-      "options": [
-        "روالد دال",
-        "ج. ر. ر. تولكين",
-        "ج. ك. رولينج",
-        "ستيفن كينج"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Harry_Potter_(film_series)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Harry Potter (film series)",
-      "check": "J. K. Rowling"
-    },
-    {
-      "id": "movies-010",
-      "category": "movies",
-      "q": "فيلم Casablanca اتعرض أول مرة سنة كام؟",
-      "options": [
-        "1939",
-        "1950",
-        "1942",
-        "1945"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Casablanca_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Casablanca (film)",
-      "check": "1942"
-    },
-    {
-      "id": "movies-011",
-      "category": "movies",
-      "q": "مين بطل فيلم Gladiator (2000)؟",
-      "options": [
-        "جيرارد بتلر",
-        "براد بيت",
-        "راسل كرو",
-        "هيو جاكمان"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Gladiator_(2000_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Gladiator (2000 film)",
-      "check": "Russell Crowe"
-    },
-    {
-      "id": "movies-012",
-      "category": "movies",
-      "q": "مين بطل فيلم The Matrix (1999)؟",
-      "options": [
-        "لورنس فيشبورن",
-        "ويل سميث",
-        "كيانو ريفز",
-        "توم كروز"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/The_Matrix",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Matrix",
-      "check": "Keanu Reeves"
-    },
-    {
-      "id": "movies-013",
-      "category": "movies",
-      "q": "مين مخرج فيلم Pulp Fiction؟",
-      "options": [
-        "الأخوان كوين",
-        "كوينتن تارانتينو",
-        "جاي ريتشي",
-        "ديفيد فينشر"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Pulp_Fiction",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Pulp Fiction",
-      "check": "Quentin Tarantino"
-    },
-    {
-      "id": "movies-014",
-      "category": "movies",
-      "q": "فيلم Spirited Away من إنتاج أنهي استوديو؟",
-      "options": [
-        "بيكسار",
-        "دريم ووركس",
-        "توي أنيميشن",
-        "ستوديو جيبلي"
+        "الغزال",
+        "الحصان",
+        "الأسد",
+        "الفهد"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Spirited Away",
-      "check": "Studio Ghibli"
+      "source": "https://en.wikipedia.org/wiki/Cheetah",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cheetah",
+      "check": "fastest land animal"
     },
     {
-      "id": "movies-015",
-      "category": "movies",
-      "q": "مين مخرج فيلم Psycho (1960)؟",
+      "id": "animals-003",
+      "category": "animals",
+      "q": "إيه أكبر طائر عايش دلوقتي؟",
       "options": [
-        "أورسون ويلز",
-        "بيلي وايلدر",
-        "ألفريد هيتشكوك",
-        "ستانلي كوبريك"
+        "البطريق الإمبراطور",
+        "النسر",
+        "النعامة",
+        "الطاووس"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Psycho_(1960_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Psycho (1960 film)",
-      "check": "Alfred Hitchcock"
+      "source": "https://en.wikipedia.org/wiki/Ostrich",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ostrich",
+      "check": "largest living bird"
     },
     {
-      "id": "movies-016",
-      "category": "movies",
-      "q": "مين الممثل اللي لعب دور ريد في فيلم The Shawshank Redemption؟",
+      "id": "animals-004",
+      "category": "animals",
+      "q": "البطريق طائر بس مش بيطير، بيتحرك في المية إزاي؟",
       "options": [
-        "تيم روبنز",
-        "دينزل واشنطن",
-        "صامويل ل. جاكسون",
-        "مورجان فريمان"
+        "بيطير لمسافات قصيرة",
+        "بيزحف على بطنه بس",
+        "بيطير بس في الليل",
+        "بيعوم ويغطس"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/The_Shawshank_Redemption",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Shawshank Redemption",
-      "check": "Morgan Freeman"
+      "source": "https://en.wikipedia.org/wiki/Penguin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Penguin",
+      "check": "flightless"
     },
     {
-      "id": "movies-017",
-      "category": "movies",
-      "q": "أحداث فيلم Slumdog Millionaire بتحصل في أنهي مدينة؟",
+      "id": "animals-005",
+      "category": "animals",
+      "q": "الأخطبوط عنده كام قلب؟",
       "options": [
-        "نيودلهي",
+        "تلاتة",
+        "أربعة",
+        "قلب واحد",
+        "قلبين"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Octopus",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Octopus",
+      "check": "three hearts"
+    },
+    {
+      "id": "animals-006",
+      "category": "animals",
+      "q": "إيه الثديي الوحيد اللي بيطير بجد؟",
+      "options": [
+        "البطريق",
+        "السنجاب الطاير",
+        "النعامة",
+        "الخفاش"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Bat",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bat",
+      "check": "fly"
+    },
+    {
+      "id": "animals-007",
+      "category": "animals",
+      "q": "الجمل بيخزن إيه في سنامه؟",
+      "options": [
+        "هوا",
+        "مية",
+        "ملح",
+        "دهون"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Camel",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Camel",
+      "check": "fat"
+    },
+    {
+      "id": "animals-008",
+      "category": "animals",
+      "q": "رقبة الزرافة فيها كام فقرة؟",
+      "options": [
+        "خمسة",
+        "تلاتين",
+        "عشرين",
+        "سبعة"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Giraffe",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Giraffe",
+      "check": "seven"
+    },
+    {
+      "id": "animals-009",
+      "category": "animals",
+      "q": "الباندا العملاقة أساس أكبرها إيه؟",
+      "options": [
+        "الخيزران",
+        "السمك",
+        "اللحوم",
+        "الفواكه"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Giant_panda",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Giant panda",
+      "check": "bamboo"
+    },
+    {
+      "id": "animals-010",
+      "category": "animals",
+      "q": "الكوالا بتاكل من شجر إيه؟",
+      "options": [
+        "الصنوبر",
+        "البلوط",
+        "النخيل",
+        "اليوكالبتوس"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Koala",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Koala",
+      "check": "eucalyptus"
+    },
+    {
+      "id": "animals-011",
+      "category": "animals",
+      "q": "العنكبوت عنده كام رجل؟",
+      "options": [
+        "عشرة",
+        "تمانية",
+        "ستة",
+        "أربعة"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Spider",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Spider",
+      "check": "eight"
+    },
+    {
+      "id": "animals-012",
+      "category": "animals",
+      "q": "الحشرات عندها كام رجل؟",
+      "options": [
+        "عشرة",
+        "ستة",
+        "أربعة",
+        "تمانية"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Insect",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Insect",
+      "check": "six"
+    },
+    {
+      "id": "animals-013",
+      "category": "animals",
+      "q": "الدولفين حيوان من أنهي نوع؟",
+      "options": [
+        "زواحف",
+        "برمائيات",
+        "سمك",
+        "ثديي"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Dolphin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Dolphin",
+      "check": "mammal"
+    },
+    {
+      "id": "animals-014",
+      "category": "animals",
+      "q": "إيه أكبر سمكة في العالم؟",
+      "options": [
+        "القرش الأبيض",
+        "القرش الحوتي",
+        "سمكة السيف",
+        "الحوت الأزرق"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Whale_shark",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Whale shark",
+      "check": "largest"
+    },
+    {
+      "id": "animals-015",
+      "category": "animals",
+      "q": "إيه أكبر حيوان بري؟",
+      "options": [
+        "الزرافة",
+        "وحيد القرن",
+        "الفيل الإفريقي",
+        "الجاموس"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Elephant",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Elephant",
+      "check": "largest land animal"
+    },
+    {
+      "id": "animals-016",
+      "category": "animals",
+      "q": "إيه أطول حيوان في العالم؟",
+      "options": [
+        "الحصان",
+        "الجمل",
+        "الزرافة",
+        "الفيل"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Giraffe",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Giraffe",
+      "check": "tallest"
+    },
+    {
+      "id": "animals-017",
+      "category": "animals",
+      "q": "الكنغر بيعيش في أنهي قارة؟",
+      "options": [
+        "آسيا",
+        "أستراليا",
+        "أمريكا الجنوبية",
+        "إفريقيا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Kangaroo",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Kangaroo",
+      "check": "Australia"
+    },
+    {
+      "id": "animals-018",
+      "category": "animals",
+      "q": "البطريق الإمبراطور بيعيش فين؟",
+      "options": [
+        "غرينلاند",
+        "أيسلندا",
+        "القارة القطبية الجنوبية",
+        "القطب الشمالي"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Emperor_penguin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Emperor penguin",
+      "check": "Antarctica"
+    },
+    {
+      "id": "animals-019",
+      "category": "animals",
+      "q": "الدب القطبي بيعيش فين؟",
+      "options": [
+        "القطب الشمالي",
+        "الصحراء الكبرى",
+        "القارة القطبية الجنوبية",
+        "جبال الأنديز"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Polar_bear",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Polar bear",
+      "check": "Arctic"
+    },
+    {
+      "id": "animals-020",
+      "category": "animals",
+      "q": "إيه أكبر قرد في العالم؟",
+      "options": [
+        "الشمبانزي",
+        "البابون",
+        "الأورانجوتان",
+        "الغوريلا"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Gorilla",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Gorilla",
+      "check": "largest"
+    },
+    {
+      "id": "animals-021",
+      "category": "animals",
+      "q": "إيه أصغر طائر في العالم؟",
+      "options": [
+        "العصفور الدوري",
+        "الطنان النحلي",
+        "أبو الحسن",
+        "الكناري"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Bee_hummingbird",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bee hummingbird",
+      "check": "smallest bird"
+    },
+    {
+      "id": "animals-022",
+      "category": "animals",
+      "q": "الحوت الأزرق بيتنفس إزاي؟",
+      "options": [
+        "بجلده",
+        "برئتين وبيطلع لفوق ياخد هوا",
+        "مش محتاج هوا خالص",
+        "بخياشيم زي السمك"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Blue_whale",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Blue whale",
+      "check": "lung"
+    },
+    {
+      "id": "animals-023",
+      "category": "animals",
+      "q": "هيكل سمك القرش معمول من إيه؟",
+      "options": [
+        "ألياف",
+        "غضاريف مش عضم",
+        "عضم صلب",
+        "حراشف"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Shark",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Shark",
+      "check": "cartilage"
+    },
+    {
+      "id": "animals-024",
+      "category": "animals",
+      "q": "الأسماك بتتنفس بإيه؟",
+      "options": [
+        "الخياشيم",
+        "الحراشف",
+        "الجلد بس",
+        "الرئتين"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Fish",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Fish",
+      "check": "gills"
+    },
+    {
+      "id": "animals-025",
+      "category": "animals",
+      "q": "الثدييات بترضع صغارها إيه؟",
+      "options": [
+        "ميه بس",
+        "حبوب",
+        "حشرات",
+        "لبن"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Mammal",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Mammal",
+      "check": "milk"
+    },
+    {
+      "id": "animals-026",
+      "category": "animals",
+      "q": "جسم الطيور مغطى بإيه؟",
+      "options": [
+        "الحراشف",
+        "الفرو",
+        "الشعر",
+        "الريش"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Bird",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bird",
+      "check": "feathers"
+    },
+    {
+      "id": "animals-027",
+      "category": "animals",
+      "q": "جسم الزواحف مغطى بإيه؟",
+      "options": [
+        "حراشف",
+        "فرو",
+        "ريش",
+        "شعر"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Reptile",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Reptile",
+      "check": "scales"
+    },
+    {
+      "id": "animals-028",
+      "category": "animals",
+      "q": "إيه أخطر عضة في عالم الحيوان من ناحية القوة؟",
+      "options": [
+        "التمساح",
+        "الأسد",
+        "القرش",
+        "الذئب"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Crocodile",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Crocodile",
+      "check": "bite"
+    },
+    {
+      "id": "animals-029",
+      "category": "animals",
+      "q": "قنديل البحر عنده مخ؟",
+      "options": [
+        "أيوه، مخ كبير",
+        "عنده مخين",
+        "لأ، مفيش مخ",
+        "عنده مخ صغير جدًا"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Jellyfish",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Jellyfish",
+      "check": "brain"
+    },
+    {
+      "id": "animals-030",
+      "category": "animals",
+      "q": "نجم البحر عنده كام دراع في العادة؟",
+      "options": [
+        "خمسة",
+        "تمانية",
+        "تلاتة",
+        "عشرة"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Starfish",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Starfish",
+      "check": "five arms"
+    },
+    {
+      "id": "animals-031",
+      "category": "animals",
+      "q": "إيه السمكة اللي بتعمل شحنة كهربية؟",
+      "options": [
+        "الأنقليس الكهربي",
+        "البلطي",
+        "القرش",
+        "السلمون"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Electric_eel",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Electric eel",
+      "check": "electric"
+    },
+    {
+      "id": "animals-032",
+      "category": "animals",
+      "q": "إيه الطائر الأسرع في العالم؟",
+      "options": [
+        "الشاهين",
+        "النسر",
+        "السنونو",
+        "الصقر الحر"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Peregrine_falcon",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Peregrine falcon",
+      "check": "fastest"
+    },
+    {
+      "id": "animals-033",
+      "category": "animals",
+      "q": "إيه أكبر زواحف في العالم؟",
+      "options": [
+        "الإيجوانا",
+        "الأناكوندا",
+        "تمساح المية المالحة",
+        "السلحفاة العملاقة"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Saltwater crocodile",
+      "check": "largest"
+    },
+    {
+      "id": "animals-034",
+      "category": "animals",
+      "q": "إيه أكبر ثعبان في العالم من ناحية الوزن؟",
+      "options": [
+        "الأصلة الشبكية",
+        "الثعبان النمري",
+        "الأناكوندا الخضراء",
+        "الكوبرا الملكية"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Green_anaconda",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Green anaconda",
+      "check": "largest"
+    },
+    {
+      "id": "animals-035",
+      "category": "animals",
+      "q": "الكنغر بيحط صغيره فين؟",
+      "options": [
+        "على ضهره",
+        "في عش",
+        "في جحر",
+        "في جيب في بطنه"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Kangaroo",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Kangaroo",
+      "check": "pouch"
+    },
+    {
+      "id": "animals-036",
+      "category": "animals",
+      "q": "خلد الماء (بلاتيبوس) بيعمل إيه غريب عن الثدييات؟",
+      "options": [
+        "بيعيش في المية بس",
+        "بيبيض",
+        "بيطير",
+        "مبيعش أكتر من سنة"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Platypus",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Platypus",
+      "check": "egg"
+    },
+    {
+      "id": "animals-037",
+      "category": "animals",
+      "q": "البومة بتصطاد إمتى؟",
+      "options": [
+        "الضهر",
+        "العصر بس",
+        "بالليل",
+        "الصبح"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Owl",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Owl",
+      "check": "nocturnal"
+    },
+    {
+      "id": "animals-038",
+      "category": "animals",
+      "q": "الخفاش بيلاقي طريقه إزاي؟",
+      "options": [
+        "بصدى الصوت (إيكولوكيشن)",
+        "بالنظر القوي",
+        "بالمجال المغناطيسي",
+        "بالشم بس"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Bat",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bat",
+      "check": "echolocation"
+    },
+    {
+      "id": "animals-039",
+      "category": "animals",
+      "q": "النملة بتقدر تشيل قد إيه من وزنها؟",
+      "options": [
+        "نص وزنها بس",
+        "مبتشيلش حاجة",
+        "أكتر من وزنها بكتير",
+        "قد وزنها بالظبط"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Ant",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ant",
+      "check": "weight"
+    },
+    {
+      "id": "animals-040",
+      "category": "animals",
+      "q": "السلحفاة بتعيش قد إيه في العادة؟",
+      "options": [
+        "خمس سنين",
+        "عشر سنين",
+        "سنتين",
+        "عشرات السنين، وبعضها فوق المية"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Tortoise",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Tortoise",
+      "check": "lifespan"
+    },
+    {
+      "id": "countries-001",
+      "category": "countries",
+      "q": "إيه عاصمة اليابان؟",
+      "options": [
+        "سيول",
+        "كيوتو",
+        "أوساكا",
+        "طوكيو"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Tokyo",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Tokyo",
+      "check": "capital of Japan"
+    },
+    {
+      "id": "countries-002",
+      "category": "countries",
+      "q": "إيه عاصمة فرنسا؟",
+      "options": [
+        "مرسيليا",
+        "نيس",
+        "ليون",
+        "باريس"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Paris",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Paris",
+      "check": "capital"
+    },
+    {
+      "id": "countries-003",
+      "category": "countries",
+      "q": "إيه عاصمة أستراليا؟",
+      "options": [
+        "كانبرا",
+        "بيرث",
+        "سيدني",
+        "ملبورن"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Canberra",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Canberra",
+      "check": "capital of Australia"
+    },
+    {
+      "id": "countries-004",
+      "category": "countries",
+      "q": "إيه عاصمة كندا؟",
+      "options": [
+        "تورونتو",
+        "أوتاوا",
+        "مونتريال",
+        "فانكوفر"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Ottawa",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ottawa",
+      "check": "capital of Canada"
+    },
+    {
+      "id": "countries-005",
+      "category": "countries",
+      "q": "إيه عاصمة البرازيل؟",
+      "options": [
+        "سلفادور",
+        "ساو باولو",
+        "ريو دي جانيرو",
+        "برازيليا"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Brasília",
+      "check": "capital of Brazil"
+    },
+    {
+      "id": "countries-006",
+      "category": "countries",
+      "q": "إيه عاصمة تركيا؟",
+      "options": [
+        "أنقرة",
+        "إسطنبول",
+        "إزمير",
+        "بورصة"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Ankara",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ankara",
+      "check": "capital of Turkey"
+    },
+    {
+      "id": "countries-007",
+      "category": "countries",
+      "q": "إيه عاصمة السعودية؟",
+      "options": [
+        "جدة",
+        "مكة المكرمة",
+        "الرياض",
+        "الدمام"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Riyadh",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Riyadh",
+      "check": "capital"
+    },
+    {
+      "id": "countries-008",
+      "category": "countries",
+      "q": "إيه عاصمة المغرب؟",
+      "options": [
+        "فاس",
+        "مراكش",
+        "الرباط",
+        "الدار البيضاء"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Rabat",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Rabat",
+      "check": "capital"
+    },
+    {
+      "id": "countries-009",
+      "category": "countries",
+      "q": "إيه عاصمة مصر؟",
+      "options": [
+        "الجيزة",
+        "القاهرة",
+        "المنصورة",
+        "الإسكندرية"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Cairo",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo",
+      "check": "capital of Egypt"
+    },
+    {
+      "id": "countries-010",
+      "category": "countries",
+      "q": "إيه أكبر دولة في العالم من ناحية المساحة؟",
+      "options": [
+        "الصين",
+        "أمريكا",
+        "روسيا",
+        "كندا"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Russia",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Russia",
+      "check": "largest"
+    },
+    {
+      "id": "countries-011",
+      "category": "countries",
+      "q": "إيه أصغر دولة في العالم؟",
+      "options": [
+        "الفاتيكان",
+        "سان مارينو",
+        "مالطا",
+        "موناكو"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Vatican_City",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Vatican City",
+      "check": "smallest"
+    },
+    {
+      "id": "countries-012",
+      "category": "countries",
+      "q": "أنهي دولة عندها أكبر عدد سكان في العالم؟",
+      "options": [
+        "أمريكا",
+        "الصين",
+        "إندونيسيا",
+        "الهند"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/India",
+      "sourceNote": "ويكيبيديا (إنجليزي) – India",
+      "check": "most populous"
+    },
+    {
+      "id": "countries-013",
+      "category": "countries",
+      "q": "إيه عملة المملكة المتحدة؟",
+      "options": [
+        "اليورو",
+        "الفرنك",
+        "الجنيه الإسترليني",
+        "الدولار"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Pound_sterling",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Pound sterling",
+      "check": "United Kingdom"
+    },
+    {
+      "id": "countries-014",
+      "category": "countries",
+      "q": "إيه أكبر جزيرة في العالم؟",
+      "options": [
+        "بورنيو",
+        "أستراليا",
+        "مدغشقر",
+        "جرينلاند"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Greenland",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Greenland",
+      "check": "largest island"
+    },
+    {
+      "id": "countries-015",
+      "category": "countries",
+      "q": "نهر الأمازون موجود في أنهي قارة؟",
+      "options": [
+        "آسيا",
+        "أمريكا الشمالية",
+        "أمريكا الجنوبية",
+        "إفريقيا"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Amazon_River",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Amazon River",
+      "check": "South America"
+    },
+    {
+      "id": "countries-016",
+      "category": "countries",
+      "q": "جبل إيفرست على حدود أنهي دولتين؟",
+      "options": [
+        "نيبال والصين",
+        "الصين وبوتان",
+        "الهند والصين",
+        "الهند ونيبال"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Mount Everest",
+      "check": "Nepal"
+    },
+    {
+      "id": "countries-017",
+      "category": "countries",
+      "q": "إيه أخفض نقطة على سطح الأرض؟",
+      "options": [
+        "البحر الأحمر",
+        "البحر الميت",
+        "بحيرة بايكال",
+        "خندق ماريانا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Dead_Sea",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Dead Sea",
+      "check": "lowest"
+    },
+    {
+      "id": "countries-018",
+      "category": "countries",
+      "q": "قارة إفريقيا فيها كام دولة؟",
+      "options": [
+        "45",
+        "54",
+        "48",
+        "60"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Africa",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Africa",
+      "check": "54"
+    },
+    {
+      "id": "countries-019",
+      "category": "countries",
+      "q": "إيه عاصمة ألمانيا؟",
+      "options": [
+        "هامبورج",
+        "برلين",
+        "فرانكفورت",
+        "ميونخ"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Berlin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Berlin",
+      "check": "capital"
+    },
+    {
+      "id": "countries-020",
+      "category": "countries",
+      "q": "إيه عاصمة إيطاليا؟",
+      "options": [
+        "ميلانو",
+        "نابولي",
+        "تورينو",
+        "روما"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Rome",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Rome",
+      "check": "capital"
+    },
+    {
+      "id": "countries-021",
+      "category": "countries",
+      "q": "إيه عاصمة إسبانيا؟",
+      "options": [
+        "إشبيلية",
+        "مدريد",
+        "برشلونة",
+        "فالنسيا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Madrid",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Madrid",
+      "check": "capital"
+    },
+    {
+      "id": "countries-022",
+      "category": "countries",
+      "q": "إيه عاصمة الهند؟",
+      "options": [
         "كالكوتا",
-        "تشيناي",
+        "نيودلهي",
+        "بنجالور",
         "مومباي"
       ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Slumdog_Millionaire",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Slumdog Millionaire",
-      "check": "Mumbai"
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/New_Delhi",
+      "sourceNote": "ويكيبيديا (إنجليزي) – New Delhi",
+      "check": "capital"
     },
     {
-      "id": "movies-018",
-      "category": "movies",
-      "q": "مين بطل فيلم Oppenheimer (2023)؟",
+      "id": "countries-023",
+      "category": "countries",
+      "q": "إيه عاصمة الصين؟",
       "options": [
-        "برادلي كوبر",
-        "كيليان مورفي",
-        "مات ديمون",
-        "روبرت داوني جونيور"
+        "هونج كونج",
+        "بكين",
+        "شنغهاي",
+        "جوانزو"
       ],
       "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Oppenheimer_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Oppenheimer (film)",
-      "check": "Cillian Murphy"
+      "source": "https://en.wikipedia.org/wiki/Beijing",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Beijing",
+      "check": "capital"
     },
     {
-      "id": "movies-019",
-      "category": "movies",
-      "q": "فيلم Coco (2017) بيتكلم عن عيد ايه؟",
+      "id": "countries-024",
+      "category": "countries",
+      "q": "إيه عاصمة الولايات المتحدة؟",
       "options": [
-        "يوم الموتى المكسيكي",
-        "الكريسماس",
-        "رأس السنة الصينية",
-        "الهالوين"
+        "واشنطن",
+        "نيويورك",
+        "لوس أنجلوس",
+        "شيكاغو"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Coco_(2017_film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Coco (2017 film)",
-      "check": "Day of the Dead"
+      "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Washington, D.C.",
+      "check": "capital"
     },
     {
-      "id": "movies-020",
-      "category": "movies",
-      "q": "مين بطل سلسلة أفلام Mission: Impossible؟",
+      "id": "countries-025",
+      "category": "countries",
+      "q": "إيه عاصمة الأرجنتين؟",
       "options": [
-        "دانيال كريج",
-        "توم كروز",
-        "مات ديمون",
-        "فين ديزل"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Mission:_Impossible_(film_series)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Mission: Impossible (film series)",
-      "check": "Tom Cruise"
-    },
-    {
-      "id": "movies-021",
-      "category": "movies",
-      "q": "مين اللي لعب دور الجوكر في فيلم The Dark Knight؟",
-      "options": [
-        "جاريد ليتو",
-        "خواكين فينيكس",
-        "جاك نيكلسون",
-        "هيث ليدجر"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/The_Dark_Knight",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Dark Knight",
-      "check": "Heath Ledger"
-    },
-    {
-      "id": "movies-022",
-      "category": "movies",
-      "q": "فيلم Toy Story (1995) أول فيلم طويل معمول بالكمبيوتر بالكامل، من إنتاج أنهي شركة؟",
-      "options": [
-        "بيكسار",
-        "ديزني",
-        "وارنر براذرز",
-        "دريم ووركس"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Toy_Story",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Toy Story",
-      "check": "Pixar"
-    },
-    {
-      "id": "movies-023",
-      "category": "movies",
-      "q": "فيلم Jurassic Park (1993) مبني على رواية لمين؟",
-      "options": [
-        "إسحاق أزيموف",
-        "آرثر سي كلارك",
-        "مايكل كرايتون",
-        "ستيفن كينج"
+        "سانتياجو",
+        "ليما",
+        "بوينس آيرس",
+        "مونتيفيديو"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Jurassic_Park_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Jurassic Park (film)",
-      "check": "Michael Crichton"
+      "source": "https://en.wikipedia.org/wiki/Buenos_Aires",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Buenos Aires",
+      "check": "capital"
     },
     {
-      "id": "movies-024",
-      "category": "movies",
-      "q": "فيلم E.T. the Extra-Terrestrial نزل سنة كام؟",
+      "id": "countries-026",
+      "category": "countries",
+      "q": "إيه عاصمة كينيا؟",
       "options": [
-        "1982",
-        "1990",
-        "1985",
-        "1978"
+        "دار السلام",
+        "أديس أبابا",
+        "مومباسا",
+        "نيروبي"
       ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/E.T._the_Extra-Terrestrial",
-      "sourceNote": "ويكيبيديا (إنجليزي) – E.T. the Extra-Terrestrial",
-      "check": "1982"
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Nairobi",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Nairobi",
+      "check": "capital"
     },
     {
-      "id": "movies-025",
-      "category": "movies",
-      "q": "مين بطل فيلم Rocky (1976)؟",
+      "id": "countries-027",
+      "category": "countries",
+      "q": "إيه عاصمة نيجيريا؟",
       "options": [
-        "سيلفستر ستالون",
-        "أرنولد شوارزنيجر",
-        "جان كلود فاندام",
-        "بروس ويليس"
+        "أكرا",
+        "كانو",
+        "أبوجا",
+        "لاجوس"
       ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Rocky",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Rocky",
-      "check": "Sylvester Stallone"
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Abuja",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Abuja",
+      "check": "capital"
     },
     {
-      "id": "movies-026",
-      "category": "movies",
-      "q": "فيلم Amélie (2001) أحداثه في أنهي دولة؟",
+      "id": "countries-028",
+      "category": "countries",
+      "q": "أنهي دولة شكلها على الخريطة زي الحذاء؟",
       "options": [
         "إيطاليا",
         "إسبانيا",
-        "بلجيكا",
-        "فرنسا"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Am%C3%A9lie",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Amélie",
-      "check": "French"
-    },
-    {
-      "id": "movies-027",
-      "category": "movies",
-      "q": "مين بطلة فيلم The Silence of the Lambs؟",
-      "options": [
-        "نيكول كيدمان",
-        "ميريل ستريب",
-        "جودي فوستر",
-        "جوليا روبرتس"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/The_Silence_of_the_Lambs_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Silence of the Lambs (film)",
-      "check": "Jodie Foster"
-    },
-    {
-      "id": "movies-028",
-      "category": "movies",
-      "q": "في فيلم Finding Nemo، نيمو سمكة من نوع ايه؟",
-      "options": [
-        "سمكة مهرج",
-        "سمكة تنين",
-        "سمكة سيف",
-        "سمكة قرش"
+        "البرتغال",
+        "اليونان"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Finding_Nemo",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Finding Nemo",
-      "check": "clownfish"
+      "source": "https://en.wikipedia.org/wiki/Italy",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Italy",
+      "check": "boot"
     },
     {
-      "id": "movies-029",
-      "category": "movies",
-      "q": "فيلم The Godfather مبني على رواية لمين؟",
+      "id": "countries-029",
+      "category": "countries",
+      "q": "أنهي دولة أوروبية ملهاش أي ساحل على البحر؟",
       "options": [
-        "نيكولاس بيلجي",
-        "ديفيد تشيس",
-        "إليا كازان",
-        "ماريو بوزو"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/The_Godfather",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Godfather",
-      "check": "Mario Puzo"
-    },
-    {
-      "id": "movies-030",
-      "category": "movies",
-      "q": "أول حفل لتوزيع جوائز الأوسكار اتقام سنة كام؟",
-      "options": [
-        "1927",
-        "1931",
-        "1935",
-        "1929"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Academy_Awards",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Academy Awards",
-      "check": "1929"
-    },
-    {
-      "id": "movies-031",
-      "category": "movies",
-      "q": "في فيلم Cast Away، توم هانكس بيلاقي نفسه لوحده فين؟",
-      "options": [
-        "جزيرة مهجورة",
-        "جوه سفينة",
-        "قمة جبل تلج",
-        "صحرا كبيرة"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Cast_Away",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Cast Away",
-      "check": "island"
-    },
-    {
-      "id": "movies-032",
-      "category": "movies",
-      "q": "مين مخرج فيلم Mad Max: Fury Road؟",
-      "options": [
-        "كريستوفر نولان",
-        "زاك سنايدر",
-        "جورج ميلر",
-        "ريدلي سكوت"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Mad_Max:_Fury_Road",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Mad Max: Fury Road",
-      "check": "George Miller"
-    },
-    {
-      "id": "movies-033",
-      "category": "movies",
-      "q": "مين بطلة فيلم La La Land (2016)؟",
-      "options": [
-        "مارجو روبي",
-        "جينيفر لورانس",
-        "إيما ستون",
-        "إيما واتسون"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/La_La_Land",
-      "sourceNote": "ويكيبيديا (إنجليزي) – La La Land",
-      "check": "Emma Stone"
-    },
-    {
-      "id": "movies-034",
-      "category": "movies",
-      "q": "مين بطل فيلم The Truman Show؟",
-      "options": [
-        "ويل فيريل",
-        "بن ستيلر",
-        "آدم ساندلر",
-        "جيم كاري"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/The_Truman_Show",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Truman Show",
-      "check": "Jim Carrey"
-    },
-    {
-      "id": "movies-035",
-      "category": "movies",
-      "q": "مين المخرج المصري اللي أخرج فيلم إسكندرية ليه؟",
-      "options": [
-        "داود عبد السيد",
-        "يوسف شاهين",
-        "شادي عبد السلام",
-        "محمد خان"
+        "النرويج",
+        "سويسرا",
+        "البرتغال",
+        "إسبانيا"
       ],
       "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Alexandria..._Why%3F",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Alexandria... Why?",
-      "check": "Youssef Chahine"
+      "source": "https://en.wikipedia.org/wiki/Switzerland",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Switzerland",
+      "check": "landlocked"
     },
     {
-      "id": "movies-036",
-      "category": "movies",
-      "q": "مين الممثل المصري اللي لعب دور شريف علي في فيلم Lawrence of Arabia؟",
+      "id": "countries-030",
+      "category": "countries",
+      "q": "مدينة البتراء الأثرية موجودة في أنهي دولة؟",
       "options": [
-        "رشدي أباظة",
-        "صلاح ذو الفقار",
-        "أحمد رمزي",
-        "عمر الشريف"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Lawrence of Arabia (film)",
-      "check": "Omar Sharif"
-    },
-    {
-      "id": "movies-037",
-      "category": "movies",
-      "q": "فيلم The Lion King (1994) من إنتاج أنهي شركة؟",
-      "options": [
-        "بيكسار",
-        "دريم ووركس",
-        "وارنر براذرز",
-        "ديزني"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/The_Lion_King",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Lion King",
-      "check": "Walt Disney"
-    },
-    {
-      "id": "movies-038",
-      "category": "movies",
-      "q": "مين بطل فيلم Django Unchained؟",
-      "options": [
-        "جيمي فوكس",
-        "ويل سميث",
-        "إدريس إلبا",
-        "دينزل واشنطن"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Django_Unchained",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Django Unchained",
-      "check": "Jamie Foxx"
-    },
-    {
-      "id": "movies-039",
-      "category": "movies",
-      "q": "مين مخرج فيلم The Sixth Sense (1999)؟",
-      "options": [
-        "تيم برتون",
-        "إم. نايت شيامالان",
-        "جاي ريتشي",
-        "ديفيد فينشر"
+        "سوريا",
+        "الأردن",
+        "مصر",
+        "لبنان"
       ],
       "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/The_Sixth_Sense",
-      "sourceNote": "ويكيبيديا (إنجليزي) – The Sixth Sense",
-      "check": "M. Night Shyamalan"
+      "source": "https://en.wikipedia.org/wiki/Petra",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Petra",
+      "check": "Jordan"
     },
     {
-      "id": "movies-040",
-      "category": "movies",
-      "q": "فيلم Schindler's List (1993) أحداثه في أنهي حرب؟",
+      "id": "countries-031",
+      "category": "countries",
+      "q": "تاج محل موجود في أنهي دولة؟",
       "options": [
-        "الحرب العالمية التانية",
-        "الحرب الباردة",
-        "الحرب العالمية الأولى",
-        "حرب فيتنام"
+        "باكستان",
+        "بنغلاديش",
+        "نيبال",
+        "الهند"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Taj Mahal",
+      "check": "India"
+    },
+    {
+      "id": "countries-032",
+      "category": "countries",
+      "q": "ساعة بيج بن موجودة في أنهي مدينة؟",
+      "options": [
+        "لندن",
+        "باريس",
+        "روما",
+        "دبلن"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Schindler%27s_List",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Schindler's List",
-      "check": "World War II"
+      "source": "https://en.wikipedia.org/wiki/Big_Ben",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Big Ben",
+      "check": "London"
+    },
+    {
+      "id": "countries-033",
+      "category": "countries",
+      "q": "تمثال الحرية في نيويورك كان هدية من أنهي دولة؟",
+      "options": [
+        "إسبانيا",
+        "فرنسا",
+        "هولندا",
+        "إنجلترا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Statue of Liberty",
+      "check": "France"
+    },
+    {
+      "id": "countries-034",
+      "category": "countries",
+      "q": "الكولوسيوم الأثري موجود في أنهي مدينة؟",
+      "options": [
+        "إسطنبول",
+        "أثينا",
+        "روما",
+        "قرطاج"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Colosseum",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Colosseum",
+      "check": "Rome"
+    },
+    {
+      "id": "countries-035",
+      "category": "countries",
+      "q": "ماتشو بيتشو موجودة في أنهي دولة؟",
+      "options": [
+        "بوليفيا",
+        "تشيلي",
+        "المكسيك",
+        "بيرو"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Machu Picchu",
+      "check": "Peru"
+    },
+    {
+      "id": "countries-036",
+      "category": "countries",
+      "q": "إيه أكبر دولة عربية من ناحية المساحة؟",
+      "options": [
+        "السودان",
+        "السعودية",
+        "ليبيا",
+        "الجزائر"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Algeria",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Algeria",
+      "check": "largest country in Africa"
+    },
+    {
+      "id": "countries-037",
+      "category": "countries",
+      "q": "أنهي دولة عندها أكبر عدد سكان في إفريقيا؟",
+      "options": [
+        "مصر",
+        "نيجيريا",
+        "إثيوبيا",
+        "جنوب إفريقيا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Nigeria",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Nigeria",
+      "check": "most populous"
+    },
+    {
+      "id": "countries-038",
+      "category": "countries",
+      "q": "إيه عملة مصر؟",
+      "options": [
+        "الجنيه المصري",
+        "الدرهم",
+        "الريال",
+        "الدينار"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Egyptian_pound",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Egyptian pound",
+      "check": "Egyptian pound"
+    },
+    {
+      "id": "countries-039",
+      "category": "countries",
+      "q": "إيه أطول نهر في أوروبا؟",
+      "options": [
+        "الفولجا",
+        "الراين",
+        "الدانوب",
+        "السين"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Volga",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Volga",
+      "check": "longest"
+    },
+    {
+      "id": "countries-040",
+      "category": "countries",
+      "q": "إيه أكبر دولة في أمريكا الجنوبية؟",
+      "options": [
+        "بيرو",
+        "الأرجنتين",
+        "كولومبيا",
+        "البرازيل"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Brazil",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Brazil",
+      "check": "largest"
     },
     {
       "id": "food-001",
@@ -1236,1206 +1836,6 @@
       "check": "semolina"
     },
     {
-      "id": "objects-001",
-      "category": "objects",
-      "q": "مين اللي عمل أول مصباح كهربائي عملي؟",
-      "options": [
-        "توماس إديسون",
-        "نيكولا تسلا",
-        "أليساندرو فولتا",
-        "مايكل فاراداي"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Incandescent light bulb",
-      "check": "Edison"
-    },
-    {
-      "id": "objects-002",
-      "category": "objects",
-      "q": "أول طيران بمحرك حصل سنة كام؟",
-      "options": [
-        "1920",
-        "1912",
-        "1899",
-        "1903"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Wright_brothers",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Wright brothers",
-      "check": "1903"
-    },
-    {
-      "id": "objects-003",
-      "category": "objects",
-      "q": "مين مخترع التليفون؟",
-      "options": [
-        "جولييلمو ماركوني",
-        "نيكولا تسلا",
-        "ألكسندر جراهام بيل",
-        "توماس إديسون"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Telephone",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Telephone",
-      "check": "Bell"
-    },
-    {
-      "id": "objects-004",
-      "category": "objects",
-      "q": "مين أول واحد عمل اتصال لاسلكي (راديو)؟",
-      "options": [
-        "مايكل فاراداي",
-        "ألكسندر جراهام بيل",
-        "صامويل مورس",
-        "جولييلمو ماركوني"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Radio",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Radio",
-      "check": "Marconi"
-    },
-    {
-      "id": "objects-005",
-      "category": "objects",
-      "q": "كود التلغراف الشهير (المورس) اسمه على مين؟",
-      "options": [
-        "صامويل مورس",
-        "نيكولا تسلا",
-        "توماس إديسون",
-        "جيمس كلارك ماكسويل"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Telegraph",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Telegraph",
-      "check": "Morse"
-    },
-    {
-      "id": "objects-006",
-      "category": "objects",
-      "q": "مين اخترع الديناميت؟",
-      "options": [
-        "مايكل فاراداي",
-        "توماس إديسون",
-        "ألفريد نوبل",
-        "جون دالتون"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Dynamite",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Dynamite",
-      "check": "Nobel"
-    },
-    {
-      "id": "objects-007",
-      "category": "objects",
-      "q": "مين اكتشف البنسلين؟",
-      "options": [
-        "إدوارد جينر",
-        "ألكسندر فليمنج",
-        "لويس باستور",
-        "روبرت كوخ"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Penicillin",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Penicillin",
-      "check": "Fleming"
-    },
-    {
-      "id": "objects-008",
-      "category": "objects",
-      "q": "الورق اتعمل أول مرة في أنهي دولة؟",
-      "options": [
-        "مصر",
-        "الهند",
-        "اليونان",
-        "الصين"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Paper",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Paper",
-      "check": "China"
-    },
-    {
-      "id": "objects-009",
-      "category": "objects",
-      "q": "البوصلة المغناطيسية ظهرت الأول في أنهي دولة؟",
-      "options": [
-        "البرتغال",
-        "إيطاليا",
-        "إنجلترا",
-        "الصين"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Compass",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Compass",
-      "check": "China"
-    },
-    {
-      "id": "objects-010",
-      "category": "objects",
-      "q": "البارود اخترعوه الأول في أنهي دولة؟",
-      "options": [
-        "ألمانيا",
-        "تركيا",
-        "الصين",
-        "اليابان"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Gunpowder",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Gunpowder",
-      "check": "China"
-    },
-    {
-      "id": "objects-011",
-      "category": "objects",
-      "q": "العجلة ظهرت أول مرة في أنهي حضارة؟",
-      "options": [
-        "الصين",
-        "بلاد ما بين النهرين",
-        "مصر القديمة",
-        "الإغريق"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Wheel",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Wheel",
-      "check": "Mesopotamia"
-    },
-    {
-      "id": "objects-012",
-      "category": "objects",
-      "q": "أول بلاستيك صناعي (الباكيلايت) عمله مين؟",
-      "options": [
-        "ليو باكيلاند",
-        "جورج إيستمان",
-        "ألكسندر باركيس",
-        "توماس إديسون"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Bakelite",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bakelite",
-      "check": "Baekeland"
-    },
-    {
-      "id": "objects-013",
-      "category": "objects",
-      "q": "أول كمبيوتر إلكتروني رقمي للأغراض العامة (سنة ١٩٤٥) اسمه إيه؟",
-      "options": [
-        "آي بي إم ٧٠١",
-        "كولوسوس",
-        "يونيفاك ١",
-        "إينياك (ENIAC)"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/ENIAC",
-      "sourceNote": "ويكيبيديا (إنجليزي) – ENIAC",
-      "check": "general-purpose"
-    },
-    {
-      "id": "objects-014",
-      "category": "objects",
-      "q": "أول موبايل تجاري (موتورولا ديناتاك) نزل سنة كام؟",
-      "options": [
-        "2000",
-        "1992",
-        "1973",
-        "1983"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Motorola_DynaTAC",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Motorola DynaTAC",
-      "check": "1983"
-    },
-    {
-      "id": "objects-015",
-      "category": "objects",
-      "q": "الطباعة بالحروف المتحركة في أوروبا بدأت مع مين؟",
-      "options": [
-        "يوهانس جوتنبرج",
-        "ليوناردو دافنشي",
-        "نيكولاس كوبرنيكوس",
-        "جاليليو جاليلي"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Printing_press",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Printing press",
-      "check": "Gutenberg"
-    },
-    {
-      "id": "objects-016",
-      "category": "objects",
-      "q": "مين أول واحد استخدم التلسكوب في الفلك؟",
-      "options": [
-        "كريستوفر كولومبوس",
-        "جاليليو جاليلي",
-        "يوهانس كبلر",
-        "إسحاق نيوتن"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Telescope",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Telescope",
-      "check": "Galileo"
-    },
-    {
-      "id": "objects-017",
-      "category": "objects",
-      "q": "مين أول واحد شاف الخلايا تحت الميكروسكوب؟",
-      "options": [
-        "لويس باستور",
-        "توماس إديسون",
-        "أنطوني فان ليفينهوك",
-        "روبرت هوك"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Microscope",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Microscope",
-      "check": "Hooke"
-    },
-    {
-      "id": "objects-018",
-      "category": "objects",
-      "q": "أول أداة لقياس الحرارة (الترموسكوب) عملها مين؟",
-      "options": [
-        "أندرس سيلسيوس",
-        "جاليليو جاليلي",
-        "إسحاق نيوتن",
-        "دانيال فهرنهايت"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Thermometer",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Thermometer",
-      "check": "Galileo"
-    },
-    {
-      "id": "objects-019",
-      "category": "objects",
-      "q": "أول بطارية كهربائية (عمود فولتا) عملها مين؟",
-      "options": [
-        "مايكل فاراداي",
-        "بنجامين فرانكلين",
-        "أليساندرو فولتا",
-        "توماس إديسون"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Alessandro_Volta",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Alessandro Volta",
-      "check": "Volta"
-    },
-    {
-      "id": "objects-020",
-      "category": "objects",
-      "q": "الإنترنت بدأ من مشروع بحثي اسمه إيه؟",
-      "options": [
-        "أربانت (ARPANET)",
-        "إنترانت",
-        "الشبكة العنكبوتية",
-        "بلوتوث"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Internet",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Internet",
-      "check": "ARPANET"
-    },
-    {
-      "id": "objects-021",
-      "category": "objects",
-      "q": "أول قمر صناعي (سبوتنيك ١) اتبعت للفضاء سنة كام؟",
-      "options": [
-        "1957",
-        "1969",
-        "1961",
-        "1950"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Sputnik_1",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Sputnik 1",
-      "check": "1957"
-    },
-    {
-      "id": "objects-022",
-      "category": "objects",
-      "q": "أول ليزر اتعمل سنة ١٩٦٠ على إيد مين؟",
-      "options": [
-        "توماس إديسون",
-        "ثيودور مايمان",
-        "ألبرت أينشتاين",
-        "نيكولا تسلا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Laser",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Laser",
-      "check": "Maiman"
-    },
-    {
-      "id": "objects-023",
-      "category": "objects",
-      "q": "مين اللي اكتشف الأشعة السينية (X-ray)؟",
-      "options": [
-        "ماري كوري",
-        "فيلهلم رونتجن",
-        "إسحاق نيوتن",
-        "ألبرت أينشتاين"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/X-ray",
-      "sourceNote": "ويكيبيديا (إنجليزي) – X-ray",
-      "check": "Röntgen"
-    },
-    {
-      "id": "objects-024",
-      "category": "objects",
-      "q": "مين اللي عمل أول صورة فوتوغرافية دائمة؟",
-      "options": [
-        "جورج إيستمان",
-        "لويس داجير",
-        "توماس إديسون",
-        "نيسيفور نيبس"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Photography",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Photography",
-      "check": "Niépce"
-    },
-    {
-      "id": "objects-025",
-      "category": "objects",
-      "q": "أول قطر بخاري ناجح عمله مين؟",
-      "options": [
-        "كارل بنز",
-        "روبرت فولتون",
-        "جورج ستيفنسون",
-        "جيمس وات"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Steam_locomotive",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Steam locomotive",
-      "check": "Stephenson"
-    },
-    {
-      "id": "objects-026",
-      "category": "objects",
-      "q": "أول عربية بمحرك بنزين عملها مين؟",
-      "options": [
-        "رودولف ديزل",
-        "هنري فورد",
-        "جوتليب دايملر",
-        "كارل بنز"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Car",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Car",
-      "check": "Benz"
-    },
-    {
-      "id": "objects-027",
-      "category": "objects",
-      "q": "مين رسم أول تصميم لمروحية (هليكوبتر)؟",
-      "options": [
-        "ليوناردو دافنشي",
-        "إيغور سيكورسكي",
-        "توماس إديسون",
-        "الأخوان رايت"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Helicopter",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Helicopter",
-      "check": "Leonardo"
-    },
-    {
-      "id": "objects-028",
-      "category": "objects",
-      "q": "القلم الجاف اخترعه مين؟",
-      "options": [
-        "لازلو بيرو",
-        "جورج إيستمان",
-        "توماس إديسون",
-        "جون هولاند"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Ballpoint_pen",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Ballpoint pen",
-      "check": "Bíró"
-    },
-    {
-      "id": "objects-029",
-      "category": "objects",
-      "q": "مين أول واحد عمل تلفزيون إلكتروني عملي؟",
-      "options": [
-        "جون لوجي بيرد",
-        "فيليو فارنسورث",
-        "نيكولا تسلا",
-        "توماس إديسون"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Television",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Television",
-      "check": "Baird"
-    },
-    {
-      "id": "objects-030",
-      "category": "objects",
-      "q": "الميكروويف اتعمل أول مرة على إيد مين؟",
-      "options": [
-        "بيرسي سبنسر",
-        "نيكولا تسلا",
-        "توماس إديسون",
-        "جيمس وات"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Microwave_oven",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Microwave oven",
-      "check": "Spencer"
-    },
-    {
-      "id": "objects-031",
-      "category": "objects",
-      "q": "المكيف الكهربائي اخترعه مين؟",
-      "options": [
-        "توماس إديسون",
-        "نيكولا تسلا",
-        "ويليس كاريير",
-        "جورج ويستنغهاوس"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Air_conditioner",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Air conditioner",
-      "check": "Carrier"
-    },
-    {
-      "id": "objects-032",
-      "category": "objects",
-      "q": "المصعد الآمن اخترعه مين؟",
-      "options": [
-        "هنري فورد",
-        "توماس إديسون",
-        "إليشا أوتيس",
-        "ألكسندر جراهام بيل"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Elevator",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Elevator",
-      "check": "Otis"
-    },
-    {
-      "id": "objects-033",
-      "category": "objects",
-      "q": "أول مترو في العالم (مترو لندن) افتتح سنة كام؟",
-      "options": [
-        "1875",
-        "1920",
-        "1900",
-        "1863"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/London_Underground",
-      "sourceNote": "ويكيبيديا (إنجليزي) – London Underground",
-      "check": "1863"
-    },
-    {
-      "id": "objects-034",
-      "category": "objects",
-      "q": "برج إيفل اتبنى سنة كام؟",
-      "options": [
-        "1912",
-        "1900",
-        "1875",
-        "1889"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Eiffel Tower",
-      "check": "1889"
-    },
-    {
-      "id": "objects-035",
-      "category": "objects",
-      "q": "كوبري بروكلين في نيويورك افتتح سنة كام؟",
-      "options": [
-        "1883",
-        "1900",
-        "1915",
-        "1870"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Brooklyn Bridge",
-      "check": "1883"
-    },
-    {
-      "id": "objects-036",
-      "category": "objects",
-      "q": "أطول برج في العالم (برج خليفة) موجود في أنهي مدينة؟",
-      "options": [
-        "دبي",
-        "نيويورك",
-        "شنغهاي",
-        "الرياض"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Burj Khalifa",
-      "check": "tallest"
-    },
-    {
-      "id": "objects-037",
-      "category": "objects",
-      "q": "أول آيفون نزل سنة كام؟",
-      "options": [
-        "2010",
-        "2012",
-        "2005",
-        "2007"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
-      "sourceNote": "ويكيبيديا (إنجليزي) – IPhone (1st generation)",
-      "check": "2007"
-    },
-    {
-      "id": "objects-038",
-      "category": "objects",
-      "q": "نظام تحديد المواقع GPS بيعتمد على إيه؟",
-      "options": [
-        "أبراج اتصالات أرضية",
-        "بوصلة مغناطيسية",
-        "أقمار صناعية",
-        "خرايط مطبوعة"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Global_Positioning_System",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Global Positioning System",
-      "check": "satellites"
-    },
-    {
-      "id": "objects-039",
-      "category": "objects",
-      "q": "اسم تقنية البلوتوث جاي من اسم مين؟",
-      "options": [
-        "ملك دنماركي قديم",
-        "مخترع أمريكي",
-        "شركة يابانية",
-        "عالم فيزياء سويدي"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Bluetooth",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bluetooth",
-      "check": "Harald"
-    },
-    {
-      "id": "objects-040",
-      "category": "objects",
-      "q": "أول كمبيوتر شخصي من IBM نزل سنة كام؟",
-      "options": [
-        "1995",
-        "1990",
-        "1981",
-        "1975"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/IBM_PC",
-      "sourceNote": "ويكيبيديا (إنجليزي) – IBM PC",
-      "check": "1981"
-    },
-    {
-      "id": "animals-001",
-      "category": "animals",
-      "q": "إيه أكبر حيوان عايش على الأرض؟",
-      "options": [
-        "الحوت الأزرق",
-        "الفيل الإفريقي",
-        "القرش الأبيض",
-        "الزرافة"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Blue_whale",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Blue whale",
-      "check": "largest animal"
-    },
-    {
-      "id": "animals-002",
-      "category": "animals",
-      "q": "إيه أسرع حيوان بري؟",
-      "options": [
-        "الغزال",
-        "الحصان",
-        "الأسد",
-        "الفهد"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Cheetah",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Cheetah",
-      "check": "fastest land animal"
-    },
-    {
-      "id": "animals-003",
-      "category": "animals",
-      "q": "إيه أكبر طائر عايش دلوقتي؟",
-      "options": [
-        "البطريق الإمبراطور",
-        "النسر",
-        "النعامة",
-        "الطاووس"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Ostrich",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Ostrich",
-      "check": "largest living bird"
-    },
-    {
-      "id": "animals-004",
-      "category": "animals",
-      "q": "البطريق طائر بس مش بيطير، بيتحرك في المية إزاي؟",
-      "options": [
-        "بيطير لمسافات قصيرة",
-        "بيزحف على بطنه بس",
-        "بيطير بس في الليل",
-        "بيعوم ويغطس"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Penguin",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Penguin",
-      "check": "flightless"
-    },
-    {
-      "id": "animals-005",
-      "category": "animals",
-      "q": "الأخطبوط عنده كام قلب؟",
-      "options": [
-        "تلاتة",
-        "أربعة",
-        "قلب واحد",
-        "قلبين"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Octopus",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Octopus",
-      "check": "three hearts"
-    },
-    {
-      "id": "animals-006",
-      "category": "animals",
-      "q": "إيه الثديي الوحيد اللي بيطير بجد؟",
-      "options": [
-        "البطريق",
-        "السنجاب الطاير",
-        "النعامة",
-        "الخفاش"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Bat",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bat",
-      "check": "fly"
-    },
-    {
-      "id": "animals-007",
-      "category": "animals",
-      "q": "الجمل بيخزن إيه في سنامه؟",
-      "options": [
-        "هوا",
-        "مية",
-        "ملح",
-        "دهون"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Camel",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Camel",
-      "check": "fat"
-    },
-    {
-      "id": "animals-008",
-      "category": "animals",
-      "q": "رقبة الزرافة فيها كام فقرة؟",
-      "options": [
-        "خمسة",
-        "تلاتين",
-        "عشرين",
-        "سبعة"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Giraffe",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Giraffe",
-      "check": "seven"
-    },
-    {
-      "id": "animals-009",
-      "category": "animals",
-      "q": "الباندا العملاقة أساس أكبرها إيه؟",
-      "options": [
-        "الخيزران",
-        "السمك",
-        "اللحوم",
-        "الفواكه"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Giant_panda",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Giant panda",
-      "check": "bamboo"
-    },
-    {
-      "id": "animals-010",
-      "category": "animals",
-      "q": "الكوالا بتاكل من شجر إيه؟",
-      "options": [
-        "الصنوبر",
-        "البلوط",
-        "النخيل",
-        "اليوكالبتوس"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Koala",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Koala",
-      "check": "eucalyptus"
-    },
-    {
-      "id": "animals-011",
-      "category": "animals",
-      "q": "العنكبوت عنده كام رجل؟",
-      "options": [
-        "عشرة",
-        "تمانية",
-        "ستة",
-        "أربعة"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Spider",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Spider",
-      "check": "eight"
-    },
-    {
-      "id": "animals-012",
-      "category": "animals",
-      "q": "الحشرات عندها كام رجل؟",
-      "options": [
-        "عشرة",
-        "ستة",
-        "أربعة",
-        "تمانية"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Insect",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Insect",
-      "check": "six"
-    },
-    {
-      "id": "animals-013",
-      "category": "animals",
-      "q": "الدولفين حيوان من أنهي نوع؟",
-      "options": [
-        "زواحف",
-        "برمائيات",
-        "سمك",
-        "ثديي"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Dolphin",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Dolphin",
-      "check": "mammal"
-    },
-    {
-      "id": "animals-014",
-      "category": "animals",
-      "q": "إيه أكبر سمكة في العالم؟",
-      "options": [
-        "القرش الأبيض",
-        "القرش الحوتي",
-        "سمكة السيف",
-        "الحوت الأزرق"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Whale_shark",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Whale shark",
-      "check": "largest"
-    },
-    {
-      "id": "animals-015",
-      "category": "animals",
-      "q": "إيه أكبر حيوان بري؟",
-      "options": [
-        "الزرافة",
-        "وحيد القرن",
-        "الفيل الإفريقي",
-        "الجاموس"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Elephant",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Elephant",
-      "check": "largest land animal"
-    },
-    {
-      "id": "animals-016",
-      "category": "animals",
-      "q": "إيه أطول حيوان في العالم؟",
-      "options": [
-        "الحصان",
-        "الجمل",
-        "الزرافة",
-        "الفيل"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Giraffe",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Giraffe",
-      "check": "tallest"
-    },
-    {
-      "id": "animals-017",
-      "category": "animals",
-      "q": "الكنغر بيعيش في أنهي قارة؟",
-      "options": [
-        "آسيا",
-        "أستراليا",
-        "أمريكا الجنوبية",
-        "إفريقيا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Kangaroo",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Kangaroo",
-      "check": "Australia"
-    },
-    {
-      "id": "animals-018",
-      "category": "animals",
-      "q": "البطريق الإمبراطور بيعيش فين؟",
-      "options": [
-        "غرينلاند",
-        "أيسلندا",
-        "القارة القطبية الجنوبية",
-        "القطب الشمالي"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Emperor_penguin",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Emperor penguin",
-      "check": "Antarctica"
-    },
-    {
-      "id": "animals-019",
-      "category": "animals",
-      "q": "الدب القطبي بيعيش فين؟",
-      "options": [
-        "القطب الشمالي",
-        "الصحراء الكبرى",
-        "القارة القطبية الجنوبية",
-        "جبال الأنديز"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Polar_bear",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Polar bear",
-      "check": "Arctic"
-    },
-    {
-      "id": "animals-020",
-      "category": "animals",
-      "q": "إيه أكبر قرد في العالم؟",
-      "options": [
-        "الشمبانزي",
-        "البابون",
-        "الأورانجوتان",
-        "الغوريلا"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Gorilla",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Gorilla",
-      "check": "largest"
-    },
-    {
-      "id": "animals-021",
-      "category": "animals",
-      "q": "إيه أصغر طائر في العالم؟",
-      "options": [
-        "العصفور الدوري",
-        "الطنان النحلي",
-        "أبو الحسن",
-        "الكناري"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Bee_hummingbird",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bee hummingbird",
-      "check": "smallest bird"
-    },
-    {
-      "id": "animals-022",
-      "category": "animals",
-      "q": "الحوت الأزرق بيتنفس إزاي؟",
-      "options": [
-        "بجلده",
-        "برئتين وبيطلع لفوق ياخد هوا",
-        "مش محتاج هوا خالص",
-        "بخياشيم زي السمك"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Blue_whale",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Blue whale",
-      "check": "lung"
-    },
-    {
-      "id": "animals-023",
-      "category": "animals",
-      "q": "هيكل سمك القرش معمول من إيه؟",
-      "options": [
-        "ألياف",
-        "غضاريف مش عضم",
-        "عضم صلب",
-        "حراشف"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Shark",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Shark",
-      "check": "cartilage"
-    },
-    {
-      "id": "animals-024",
-      "category": "animals",
-      "q": "الأسماك بتتنفس بإيه؟",
-      "options": [
-        "الخياشيم",
-        "الحراشف",
-        "الجلد بس",
-        "الرئتين"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Fish",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Fish",
-      "check": "gills"
-    },
-    {
-      "id": "animals-025",
-      "category": "animals",
-      "q": "الثدييات بترضع صغارها إيه؟",
-      "options": [
-        "ميه بس",
-        "حبوب",
-        "حشرات",
-        "لبن"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Mammal",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Mammal",
-      "check": "milk"
-    },
-    {
-      "id": "animals-026",
-      "category": "animals",
-      "q": "جسم الطيور مغطى بإيه؟",
-      "options": [
-        "الحراشف",
-        "الفرو",
-        "الشعر",
-        "الريش"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Bird",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bird",
-      "check": "feathers"
-    },
-    {
-      "id": "animals-027",
-      "category": "animals",
-      "q": "جسم الزواحف مغطى بإيه؟",
-      "options": [
-        "حراشف",
-        "فرو",
-        "ريش",
-        "شعر"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Reptile",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Reptile",
-      "check": "scales"
-    },
-    {
-      "id": "animals-028",
-      "category": "animals",
-      "q": "إيه أخطر عضة في عالم الحيوان من ناحية القوة؟",
-      "options": [
-        "التمساح",
-        "الأسد",
-        "القرش",
-        "الذئب"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Crocodile",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Crocodile",
-      "check": "bite"
-    },
-    {
-      "id": "animals-029",
-      "category": "animals",
-      "q": "قنديل البحر عنده مخ؟",
-      "options": [
-        "أيوه، مخ كبير",
-        "عنده مخين",
-        "لأ، مفيش مخ",
-        "عنده مخ صغير جدًا"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Jellyfish",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Jellyfish",
-      "check": "brain"
-    },
-    {
-      "id": "animals-030",
-      "category": "animals",
-      "q": "نجم البحر عنده كام دراع في العادة؟",
-      "options": [
-        "خمسة",
-        "تمانية",
-        "تلاتة",
-        "عشرة"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Starfish",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Starfish",
-      "check": "five arms"
-    },
-    {
-      "id": "animals-031",
-      "category": "animals",
-      "q": "إيه السمكة اللي بتعمل شحنة كهربية؟",
-      "options": [
-        "الأنقليس الكهربي",
-        "البلطي",
-        "القرش",
-        "السلمون"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Electric_eel",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Electric eel",
-      "check": "electric"
-    },
-    {
-      "id": "animals-032",
-      "category": "animals",
-      "q": "إيه الطائر الأسرع في العالم؟",
-      "options": [
-        "الشاهين",
-        "النسر",
-        "السنونو",
-        "الصقر الحر"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Peregrine_falcon",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Peregrine falcon",
-      "check": "fastest"
-    },
-    {
-      "id": "animals-033",
-      "category": "animals",
-      "q": "إيه أكبر زواحف في العالم؟",
-      "options": [
-        "الإيجوانا",
-        "الأناكوندا",
-        "تمساح المية المالحة",
-        "السلحفاة العملاقة"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Saltwater_crocodile",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Saltwater crocodile",
-      "check": "largest"
-    },
-    {
-      "id": "animals-034",
-      "category": "animals",
-      "q": "إيه أكبر ثعبان في العالم من ناحية الوزن؟",
-      "options": [
-        "الأصلة الشبكية",
-        "الثعبان النمري",
-        "الأناكوندا الخضراء",
-        "الكوبرا الملكية"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Green_anaconda",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Green anaconda",
-      "check": "largest"
-    },
-    {
-      "id": "animals-035",
-      "category": "animals",
-      "q": "الكنغر بيحط صغيره فين؟",
-      "options": [
-        "على ضهره",
-        "في عش",
-        "في جحر",
-        "في جيب في بطنه"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Kangaroo",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Kangaroo",
-      "check": "pouch"
-    },
-    {
-      "id": "animals-036",
-      "category": "animals",
-      "q": "خلد الماء (بلاتيبوس) بيعمل إيه غريب عن الثدييات؟",
-      "options": [
-        "بيعيش في المية بس",
-        "بيبيض",
-        "بيطير",
-        "مبيعش أكتر من سنة"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Platypus",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Platypus",
-      "check": "egg"
-    },
-    {
-      "id": "animals-037",
-      "category": "animals",
-      "q": "البومة بتصطاد إمتى؟",
-      "options": [
-        "الضهر",
-        "العصر بس",
-        "بالليل",
-        "الصبح"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Owl",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Owl",
-      "check": "nocturnal"
-    },
-    {
-      "id": "animals-038",
-      "category": "animals",
-      "q": "الخفاش بيلاقي طريقه إزاي؟",
-      "options": [
-        "بصدى الصوت (إيكولوكيشن)",
-        "بالنظر القوي",
-        "بالمجال المغناطيسي",
-        "بالشم بس"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Bat",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Bat",
-      "check": "echolocation"
-    },
-    {
-      "id": "animals-039",
-      "category": "animals",
-      "q": "النملة بتقدر تشيل قد إيه من وزنها؟",
-      "options": [
-        "نص وزنها بس",
-        "مبتشيلش حاجة",
-        "أكتر من وزنها بكتير",
-        "قد وزنها بالظبط"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Ant",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Ant",
-      "check": "weight"
-    },
-    {
-      "id": "animals-040",
-      "category": "animals",
-      "q": "السلحفاة بتعيش قد إيه في العادة؟",
-      "options": [
-        "خمس سنين",
-        "عشر سنين",
-        "سنتين",
-        "عشرات السنين، وبعضها فوق المية"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Tortoise",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Tortoise",
-      "check": "lifespan"
-    },
-    {
       "id": "general-001",
       "category": "general",
       "q": "إيه أكبر كوكب في المجموعة الشمسية؟",
@@ -3036,604 +2436,1204 @@
       "check": "ABO"
     },
     {
-      "id": "countries-001",
-      "category": "countries",
-      "q": "إيه عاصمة اليابان؟",
+      "id": "movies-001",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم باب الحديد (1958)؟",
       "options": [
-        "سيول",
-        "كيوتو",
-        "أوساكا",
-        "طوكيو"
+        "صلاح أبو سيف",
+        "حسين كمال",
+        "هنري بركات",
+        "يوسف شاهين"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Tokyo",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Tokyo",
-      "check": "capital of Japan"
+      "source": "https://en.wikipedia.org/wiki/Cairo_Station",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo Station",
+      "check": "Youssef Chahine"
     },
     {
-      "id": "countries-002",
-      "category": "countries",
-      "q": "إيه عاصمة فرنسا؟",
+      "id": "movies-002",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم إسكندرية ليه (1979)؟",
       "options": [
-        "مرسيليا",
-        "نيس",
-        "ليون",
-        "باريس"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Paris",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Paris",
-      "check": "capital"
-    },
-    {
-      "id": "countries-003",
-      "category": "countries",
-      "q": "إيه عاصمة أستراليا؟",
-      "options": [
-        "كانبرا",
-        "بيرث",
-        "سيدني",
-        "ملبورن"
+        "يوسف شاهين",
+        "داود عبد السيد",
+        "محمد خان",
+        "شادي عبد السلام"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Canberra",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Canberra",
-      "check": "capital of Australia"
+      "source": "https://en.wikipedia.org/wiki/Alexandria..._Why%3F",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Alexandria... Why?",
+      "check": "Youssef Chahine"
     },
     {
-      "id": "countries-004",
-      "category": "countries",
-      "q": "إيه عاصمة كندا؟",
+      "id": "movies-003",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم المومياء (1969)؟",
       "options": [
-        "تورونتو",
-        "أوتاوا",
-        "مونتريال",
-        "فانكوفر"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Ottawa",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Ottawa",
-      "check": "capital of Canada"
-    },
-    {
-      "id": "countries-005",
-      "category": "countries",
-      "q": "إيه عاصمة البرازيل؟",
-      "options": [
-        "سلفادور",
-        "ساو باولو",
-        "ريو دي جانيرو",
-        "برازيليا"
+        "صلاح أبو سيف",
+        "توفيق صالح",
+        "يوسف شاهين",
+        "شادي عبد السلام"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Bras%C3%ADlia",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Brasília",
-      "check": "capital of Brazil"
+      "source": "https://en.wikipedia.org/wiki/The_Night_of_Counting_the_Years",
+      "sourceNote": "ويكيبيديا (إنجليزي) – The Night of Counting the Years",
+      "check": "Shadi Abdel Salam"
     },
     {
-      "id": "countries-006",
-      "category": "countries",
-      "q": "إيه عاصمة تركيا؟",
+      "id": "movies-004",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم يوميات نائب في الأرياف؟",
       "options": [
-        "أنقرة",
-        "إسطنبول",
-        "إزمير",
-        "بورصة"
+        "حسين كمال",
+        "عاطف سالم",
+        "توفيق صالح",
+        "حسن الإمام"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Diary_of_a_Country_Prosecutor",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Diary of a Country Prosecutor",
+      "check": "Tewfik Saleh"
+    },
+    {
+      "id": "movies-005",
+      "category": "movies",
+      "q": "مين المخرج اللي بيتقال عليه رائد الواقعية في السينما المصرية؟",
+      "options": [
+        "يوسف شاهين",
+        "صلاح أبو سيف",
+        "حسن الإمام",
+        "محمد كريم"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Salah_Abu_Seif",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Salah Abu Seif",
+      "check": "Salah Abu Seif"
+    },
+    {
+      "id": "movies-006",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم دعاء الكروان؟",
+      "options": [
+        "هنري بركات",
+        "يوسف شاهين",
+        "صلاح أبو سيف",
+        "كمال الشيخ"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Ankara",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Ankara",
-      "check": "capital of Turkey"
+      "source": "https://en.wikipedia.org/wiki/Henri_Barakat",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Henri Barakat",
+      "check": "Henri Barakat"
     },
     {
-      "id": "countries-007",
-      "category": "countries",
-      "q": "إيه عاصمة السعودية؟",
+      "id": "movies-007",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم شيء من الخوف؟",
       "options": [
-        "جدة",
-        "مكة المكرمة",
-        "الرياض",
-        "الدمام"
+        "علي بدرخان",
+        "محمد خان",
+        "هنري بركات",
+        "حسين كمال"
       ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Riyadh",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Riyadh",
-      "check": "capital"
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Hussein_Kamal",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Hussein Kamal",
+      "check": "Hussein Kamal"
     },
     {
-      "id": "countries-008",
-      "category": "countries",
-      "q": "إيه عاصمة المغرب؟",
+      "id": "movies-008",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم إحنا بتوع الأتوبيس؟",
       "options": [
-        "فاس",
-        "مراكش",
-        "الرباط",
-        "الدار البيضاء"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Rabat",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Rabat",
-      "check": "capital"
-    },
-    {
-      "id": "countries-009",
-      "category": "countries",
-      "q": "إيه عاصمة مصر؟",
-      "options": [
-        "الجيزة",
-        "القاهرة",
-        "المنصورة",
-        "الإسكندرية"
+        "شريف عرفة",
+        "حسين كمال",
+        "خيري بشارة",
+        "محمد خان"
       ],
       "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Cairo",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo",
-      "check": "capital of Egypt"
+      "source": "https://en.wikipedia.org/wiki/Hussein_Kamal",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Hussein Kamal",
+      "check": "Hussein Kamal"
     },
     {
-      "id": "countries-010",
-      "category": "countries",
-      "q": "إيه أكبر دولة في العالم من ناحية المساحة؟",
+      "id": "movies-009",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم خلي بالك من زوزو؟",
       "options": [
-        "الصين",
-        "أمريكا",
-        "روسيا",
-        "كندا"
+        "حسين كمال",
+        "صلاح أبو سيف",
+        "حسن الإمام",
+        "هنري بركات"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Russia",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Russia",
-      "check": "largest"
+      "source": "https://en.wikipedia.org/wiki/Hassan_al-Imam",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Hassan al-Imam",
+      "check": "Hassan al-Imam"
     },
     {
-      "id": "countries-011",
-      "category": "countries",
-      "q": "إيه أصغر دولة في العالم؟",
+      "id": "movies-010",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم العار (1982)؟",
       "options": [
-        "الفاتيكان",
-        "سان مارينو",
-        "مالطا",
-        "موناكو"
+        "علي بدرخان",
+        "داود عبد السيد",
+        "خيري بشارة",
+        "محمد خان"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Vatican_City",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Vatican City",
-      "check": "smallest"
+      "source": "https://en.wikipedia.org/wiki/Ali_Badrakhan",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ali Badrakhan",
+      "check": "Ali Badrakhan"
     },
     {
-      "id": "countries-012",
-      "category": "countries",
-      "q": "أنهي دولة عندها أكبر عدد سكان في العالم؟",
+      "id": "movies-011",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم زوجة رجل مهم؟",
       "options": [
-        "أمريكا",
-        "الصين",
-        "إندونيسيا",
-        "الهند"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/India",
-      "sourceNote": "ويكيبيديا (إنجليزي) – India",
-      "check": "most populous"
-    },
-    {
-      "id": "countries-013",
-      "category": "countries",
-      "q": "إيه عملة المملكة المتحدة؟",
-      "options": [
-        "اليورو",
-        "الفرنك",
-        "الجنيه الإسترليني",
-        "الدولار"
+        "علي بدرخان",
+        "داود عبد السيد",
+        "محمد خان",
+        "خيري بشارة"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Pound_sterling",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Pound sterling",
-      "check": "United Kingdom"
+      "source": "https://en.wikipedia.org/wiki/Mohamed_Khan_(director)",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Mohamed Khan (director)",
+      "check": "Mohamed Khan"
     },
     {
-      "id": "countries-014",
-      "category": "countries",
-      "q": "إيه أكبر جزيرة في العالم؟",
+      "id": "movies-012",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم الأرض (1970)؟",
       "options": [
-        "بورنيو",
-        "أستراليا",
-        "مدغشقر",
-        "جرينلاند"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Greenland",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Greenland",
-      "check": "largest island"
-    },
-    {
-      "id": "countries-015",
-      "category": "countries",
-      "q": "نهر الأمازون موجود في أنهي قارة؟",
-      "options": [
-        "آسيا",
-        "أمريكا الشمالية",
-        "أمريكا الجنوبية",
-        "إفريقيا"
+        "شادي عبد السلام",
+        "صلاح أبو سيف",
+        "يوسف شاهين",
+        "توفيق صالح"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Amazon_River",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Amazon River",
-      "check": "South America"
+      "source": "https://en.wikipedia.org/wiki/Youssef_Chahine",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Youssef Chahine",
+      "check": "The Land"
     },
     {
-      "id": "countries-016",
-      "category": "countries",
-      "q": "جبل إيفرست على حدود أنهي دولتين؟",
+      "id": "movies-013",
+      "category": "movies",
+      "q": "مين أول أديب عربي ياخد جايزة نوبل في الأدب؟",
       "options": [
-        "نيبال والصين",
-        "الصين وبوتان",
-        "الهند والصين",
-        "الهند ونيبال"
+        "توفيق الحكيم",
+        "يوسف إدريس",
+        "نجيب محفوظ",
+        "طه حسين"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Naguib_Mahfouz",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Naguib Mahfouz",
+      "check": "Nobel"
+    },
+    {
+      "id": "movies-014",
+      "category": "movies",
+      "q": "ثلاثية نجيب محفوظ اسمها بالإنجليزي إيه؟",
+      "options": [
+        "The Cairo House",
+        "Alexandria Quartet",
+        "Cairo Trilogy",
+        "Palace Walk Only"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Cairo_Trilogy",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo Trilogy",
+      "check": "Naguib Mahfouz"
+    },
+    {
+      "id": "movies-015",
+      "category": "movies",
+      "q": "رواية عمارة يعقوبيان لمين؟",
+      "options": [
+        "علاء الأسواني",
+        "أحمد مراد",
+        "يوسف إدريس",
+        "نجيب محفوظ"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Mount Everest",
-      "check": "Nepal"
+      "source": "https://en.wikipedia.org/wiki/The_Yacoubian_Building",
+      "sourceNote": "ويكيبيديا (إنجليزي) – The Yacoubian Building",
+      "check": "Alaa Al Aswany"
     },
     {
-      "id": "countries-017",
-      "category": "countries",
-      "q": "إيه أخفض نقطة على سطح الأرض؟",
+      "id": "movies-016",
+      "category": "movies",
+      "q": "رواية دعاء الكروان لمين؟",
       "options": [
-        "البحر الأحمر",
-        "البحر الميت",
-        "بحيرة بايكال",
-        "خندق ماريانا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Dead_Sea",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Dead Sea",
-      "check": "lowest"
-    },
-    {
-      "id": "countries-018",
-      "category": "countries",
-      "q": "قارة إفريقيا فيها كام دولة؟",
-      "options": [
-        "45",
-        "54",
-        "48",
-        "60"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Africa",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Africa",
-      "check": "54"
-    },
-    {
-      "id": "countries-019",
-      "category": "countries",
-      "q": "إيه عاصمة ألمانيا؟",
-      "options": [
-        "هامبورج",
-        "برلين",
-        "فرانكفورت",
-        "ميونخ"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Berlin",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Berlin",
-      "check": "capital"
-    },
-    {
-      "id": "countries-020",
-      "category": "countries",
-      "q": "إيه عاصمة إيطاليا؟",
-      "options": [
-        "ميلانو",
-        "نابولي",
-        "تورينو",
-        "روما"
+        "توفيق الحكيم",
+        "إحسان عبد القدوس",
+        "نجيب محفوظ",
+        "طه حسين"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Rome",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Rome",
-      "check": "capital"
+      "source": "https://en.wikipedia.org/wiki/Taha_Hussein",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Taha Hussein",
+      "check": "Doaa"
     },
     {
-      "id": "countries-021",
-      "category": "countries",
-      "q": "إيه عاصمة إسبانيا؟",
+      "id": "movies-017",
+      "category": "movies",
+      "q": "رواية الفيل الأزرق لمين؟",
       "options": [
-        "إشبيلية",
-        "مدريد",
-        "برشلونة",
-        "فالنسيا"
+        "علاء الأسواني",
+        "أحمد خالد توفيق",
+        "نجيب محفوظ",
+        "أحمد مراد"
       ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Madrid",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Madrid",
-      "check": "capital"
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Ahmed_Mourad",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ahmed Mourad",
+      "check": "The Blue Elephant"
     },
     {
-      "id": "countries-022",
-      "category": "countries",
-      "q": "إيه عاصمة الهند؟",
+      "id": "movies-018",
+      "category": "movies",
+      "q": "مين الممثلة اللي بيتقال عليها سيدة الشاشة العربية؟",
       "options": [
-        "كالكوتا",
-        "نيودلهي",
-        "بنجالور",
-        "مومباي"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/New_Delhi",
-      "sourceNote": "ويكيبيديا (إنجليزي) – New Delhi",
-      "check": "capital"
-    },
-    {
-      "id": "countries-023",
-      "category": "countries",
-      "q": "إيه عاصمة الصين؟",
-      "options": [
-        "هونج كونج",
-        "بكين",
-        "شنغهاي",
-        "جوانزو"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Beijing",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Beijing",
-      "check": "capital"
-    },
-    {
-      "id": "countries-024",
-      "category": "countries",
-      "q": "إيه عاصمة الولايات المتحدة؟",
-      "options": [
-        "واشنطن",
-        "نيويورك",
-        "لوس أنجلوس",
-        "شيكاغو"
+        "فاتن حمامة",
+        "ماجدة",
+        "سعاد حسني",
+        "شادية"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Washington,_D.C.",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Washington, D.C.",
-      "check": "capital"
+      "source": "https://en.wikipedia.org/wiki/Faten_Hamama",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Faten Hamama",
+      "check": "Faten Hamama"
     },
     {
-      "id": "countries-025",
-      "category": "countries",
-      "q": "إيه عاصمة الأرجنتين؟",
+      "id": "movies-019",
+      "category": "movies",
+      "q": "مين بطلة فيلم خلي بالك من زوزو؟",
       "options": [
-        "سانتياجو",
-        "ليما",
-        "بوينس آيرس",
-        "مونتيفيديو"
-      ],
-      "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Buenos_Aires",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Buenos Aires",
-      "check": "capital"
-    },
-    {
-      "id": "countries-026",
-      "category": "countries",
-      "q": "إيه عاصمة كينيا؟",
-      "options": [
-        "دار السلام",
-        "أديس أبابا",
-        "مومباسا",
-        "نيروبي"
+        "نادية لطفي",
+        "شادية",
+        "فاتن حمامة",
+        "سعاد حسني"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Nairobi",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Nairobi",
-      "check": "capital"
+      "source": "https://en.wikipedia.org/wiki/Soad_Hosny",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Soad Hosny",
+      "check": "Soad Hosny"
     },
     {
-      "id": "countries-027",
-      "category": "countries",
-      "q": "إيه عاصمة نيجيريا؟",
+      "id": "movies-020",
+      "category": "movies",
+      "q": "مين بطل فيلم الكيت كات؟",
       "options": [
-        "أكرا",
-        "كانو",
-        "أبوجا",
-        "لاجوس"
+        "أحمد زكي",
+        "نور الشريف",
+        "محمود عبد العزيز",
+        "عادل إمام"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Abuja",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Abuja",
-      "check": "capital"
+      "source": "https://en.wikipedia.org/wiki/Mahmoud_Abdel_Aziz",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Mahmoud Abdel Aziz",
+      "check": "Mahmoud Abdel Aziz"
     },
     {
-      "id": "countries-028",
-      "category": "countries",
-      "q": "أنهي دولة شكلها على الخريطة زي الحذاء؟",
+      "id": "movies-021",
+      "category": "movies",
+      "q": "مين بطل فيلم العار (1982)؟",
       "options": [
+        "أحمد زكي",
+        "نور الشريف",
+        "محمود عبد العزيز",
+        "حسين فهمي"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Nour_El-Sherif",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Nour El-Sherif",
+      "check": "Nour El-Sherif"
+    },
+    {
+      "id": "movies-022",
+      "category": "movies",
+      "q": "مين الممثل اللي بيتقال عليه «الزعيم»؟",
+      "options": [
+        "أحمد زكي",
+        "عادل إمام",
+        "نور الشريف",
+        "محمود عبد العزيز"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Adel_Imam",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Adel Imam",
+      "check": "Adel Emam"
+    },
+    {
+      "id": "movies-023",
+      "category": "movies",
+      "q": "مين بطل فيلم الجزيرة (2007)؟",
+      "options": [
+        "كريم عبد العزيز",
+        "أحمد السقا",
+        "أحمد عز",
+        "محمد هنيدي"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Ahmed_El_Sakka",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ahmed El Sakka",
+      "check": "Ahmed El Sakka"
+    },
+    {
+      "id": "movies-024",
+      "category": "movies",
+      "q": "مين بطل فيلم إبراهيم الأبيض؟",
+      "options": [
+        "أحمد السقا",
+        "كريم عبد العزيز",
+        "أحمد عز",
+        "محمود عبد العزيز"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Ibrahim_El-Abyad",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ibrahim El-Abyad",
+      "check": "Ahmed El Sakka"
+    },
+    {
+      "id": "movies-025",
+      "category": "movies",
+      "q": "مين بطل فيلم كيرة والجن؟",
+      "options": [
+        "أحمد السقا",
+        "محمد هنيدي",
+        "كريم عبد العزيز",
+        "أحمد عز"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Karim_Abdel_Aziz",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Karim Abdel Aziz",
+      "check": "Karim Abdel Aziz"
+    },
+    {
+      "id": "movies-026",
+      "category": "movies",
+      "q": "مين الممثل الكوميدي اللي عمل شخصية «اللمبي»؟",
+      "options": [
+        "أحمد حلمي",
+        "محمد سعد",
+        "محمد هنيدي",
+        "كريم عبد العزيز"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Mohamed_Henedy",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Mohamed Henedy",
+      "check": "Mohamed Henedy"
+    },
+    {
+      "id": "movies-027",
+      "category": "movies",
+      "q": "مين الممثلة المصرية اللي مثلت وغنت كمان؟",
+      "options": [
+        "يسرا",
+        "فاتن حمامة",
+        "سعاد حسني",
+        "ميرفت أمين"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Soad_Hosny",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Soad Hosny",
+      "check": "singer"
+    },
+    {
+      "id": "movies-028",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم عمارة يعقوبيان (2006)؟",
+      "options": [
+        "عمرو عرفة",
+        "محمد دياب",
+        "شريف عرفة",
+        "مروان حامد"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/The_Yacoubian_Building_(film)",
+      "sourceNote": "ويكيبيديا (إنجليزي) – The Yacoubian Building (film)",
+      "check": "Marwan Hamed"
+    },
+    {
+      "id": "movies-029",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم الفيل الأزرق؟",
+      "options": [
+        "مروان حامد",
+        "طارق العريان",
+        "محمد دياب",
+        "شريف عرفة"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/The_Blue_Elephant_(film)",
+      "sourceNote": "ويكيبيديا (إنجليزي) – The Blue Elephant (film)",
+      "check": "Marwan Hamed"
+    },
+    {
+      "id": "movies-030",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم كيرة والجن؟",
+      "options": [
+        "مروان حامد",
+        "عمرو عرفة",
+        "شريف عرفة",
+        "طارق العريان"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Kira_%26_El_Gin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Kira & El Gin",
+      "check": "Marwan Hamed"
+    },
+    {
+      "id": "movies-031",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم إبراهيم الأبيض؟",
+      "options": [
+        "مروان حامد",
+        "خالد مرعي",
+        "شريف عرفة",
+        "محمد دياب"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Ibrahim_El-Abyad",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ibrahim El-Abyad",
+      "check": "Marwan Hamed"
+    },
+    {
+      "id": "movies-032",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم اشتباك (2016)؟",
+      "options": [
+        "محمد دياب",
+        "شريف عرفة",
+        "مروان حامد",
+        "طارق العريان"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Clash_(2016_film)",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Clash (2016 film)",
+      "check": "Mohamed Diab"
+    },
+    {
+      "id": "movies-033",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم 678؟",
+      "options": [
+        "خيري بشارة",
+        "مروان حامد",
+        "محمد دياب",
+        "عمرو عرفة"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Cairo_678",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo 678",
+      "check": "Mohamed Diab"
+    },
+    {
+      "id": "movies-034",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم الجزيرة (2007)؟",
+      "options": [
+        "شريف عرفة",
+        "محمد دياب",
+        "مروان حامد",
+        "طارق العريان"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Sherif_Arafa",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Sherif Arafa",
+      "check": "Sherif Arafa"
+    },
+    {
+      "id": "movies-035",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم تيتو؟",
+      "options": [
+        "شريف عرفة",
+        "مروان حامد",
+        "عمرو عرفة",
+        "طارق العريان"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Tarek_El_Eryan",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Tarek El Eryan",
+      "check": "Tarek El Eryan"
+    },
+    {
+      "id": "movies-036",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم أفريكانو؟",
+      "options": [
+        "خالد مرعي",
+        "شريف عرفة",
+        "عمرو عرفة",
+        "طارق العريان"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Amr_Arafa",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Amr Arafa",
+      "check": "Amr Arafa"
+    },
+    {
+      "id": "movies-037",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم الكيت كات؟",
+      "options": [
+        "داود عبد السيد",
+        "خيري بشارة",
+        "محمد خان",
+        "علي بدرخان"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Daoud_Abdel_Sayed",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Daoud Abdel Sayed",
+      "check": "Daoud Abdel Sayed"
+    },
+    {
+      "id": "movies-038",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم الطوق والإسورة؟",
+      "options": [
+        "عاطف الطيب",
+        "خيري بشارة",
+        "داود عبد السيد",
+        "محمد خان"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Khairy_Beshara",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Khairy Beshara",
+      "check": "Khairy Beshara"
+    },
+    {
+      "id": "movies-039",
+      "category": "movies",
+      "q": "مين اللي أخرج فيلم عين شمس؟",
+      "options": [
+        "إبراهيم البطوط",
+        "محمد دياب",
+        "يسري نصر الله",
+        "خيري بشارة"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Ibrahim_El_Batout",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ibrahim El Batout",
+      "check": "Ibrahim El Batout"
+    },
+    {
+      "id": "movies-040",
+      "category": "movies",
+      "q": "مين بطل فيلم باب الحديد؟",
+      "options": [
+        "محمود المليجي",
+        "فريد شوقي",
+        "حسين رياض",
+        "نور الشريف"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Cairo_Station",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Cairo Station",
+      "check": "Farid Shawqi"
+    },
+    {
+      "id": "objects-001",
+      "category": "objects",
+      "q": "مين اللي عمل أول مصباح كهربائي عملي؟",
+      "options": [
+        "توماس إديسون",
+        "نيكولا تسلا",
+        "أليساندرو فولتا",
+        "مايكل فاراداي"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Incandescent_light_bulb",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Incandescent light bulb",
+      "check": "Edison"
+    },
+    {
+      "id": "objects-002",
+      "category": "objects",
+      "q": "أول طيران بمحرك حصل سنة كام؟",
+      "options": [
+        "1920",
+        "1912",
+        "1899",
+        "1903"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Wright_brothers",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Wright brothers",
+      "check": "1903"
+    },
+    {
+      "id": "objects-003",
+      "category": "objects",
+      "q": "مين مخترع التليفون؟",
+      "options": [
+        "جولييلمو ماركوني",
+        "نيكولا تسلا",
+        "ألكسندر جراهام بيل",
+        "توماس إديسون"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Telephone",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Telephone",
+      "check": "Bell"
+    },
+    {
+      "id": "objects-004",
+      "category": "objects",
+      "q": "مين أول واحد عمل اتصال لاسلكي (راديو)؟",
+      "options": [
+        "مايكل فاراداي",
+        "ألكسندر جراهام بيل",
+        "صامويل مورس",
+        "جولييلمو ماركوني"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Radio",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Radio",
+      "check": "Marconi"
+    },
+    {
+      "id": "objects-005",
+      "category": "objects",
+      "q": "كود التلغراف الشهير (المورس) اسمه على مين؟",
+      "options": [
+        "صامويل مورس",
+        "نيكولا تسلا",
+        "توماس إديسون",
+        "جيمس كلارك ماكسويل"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Telegraph",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Telegraph",
+      "check": "Morse"
+    },
+    {
+      "id": "objects-006",
+      "category": "objects",
+      "q": "مين اخترع الديناميت؟",
+      "options": [
+        "مايكل فاراداي",
+        "توماس إديسون",
+        "ألفريد نوبل",
+        "جون دالتون"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Dynamite",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Dynamite",
+      "check": "Nobel"
+    },
+    {
+      "id": "objects-007",
+      "category": "objects",
+      "q": "مين اكتشف البنسلين؟",
+      "options": [
+        "إدوارد جينر",
+        "ألكسندر فليمنج",
+        "لويس باستور",
+        "روبرت كوخ"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Penicillin",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Penicillin",
+      "check": "Fleming"
+    },
+    {
+      "id": "objects-008",
+      "category": "objects",
+      "q": "الورق اتعمل أول مرة في أنهي دولة؟",
+      "options": [
+        "مصر",
+        "الهند",
+        "اليونان",
+        "الصين"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Paper",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Paper",
+      "check": "China"
+    },
+    {
+      "id": "objects-009",
+      "category": "objects",
+      "q": "البوصلة المغناطيسية ظهرت الأول في أنهي دولة؟",
+      "options": [
+        "البرتغال",
         "إيطاليا",
-        "إسبانيا",
-        "البرتغال",
-        "اليونان"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Italy",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Italy",
-      "check": "boot"
-    },
-    {
-      "id": "countries-029",
-      "category": "countries",
-      "q": "أنهي دولة أوروبية ملهاش أي ساحل على البحر؟",
-      "options": [
-        "النرويج",
-        "سويسرا",
-        "البرتغال",
-        "إسبانيا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Switzerland",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Switzerland",
-      "check": "landlocked"
-    },
-    {
-      "id": "countries-030",
-      "category": "countries",
-      "q": "مدينة البتراء الأثرية موجودة في أنهي دولة؟",
-      "options": [
-        "سوريا",
-        "الأردن",
-        "مصر",
-        "لبنان"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Petra",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Petra",
-      "check": "Jordan"
-    },
-    {
-      "id": "countries-031",
-      "category": "countries",
-      "q": "تاج محل موجود في أنهي دولة؟",
-      "options": [
-        "باكستان",
-        "بنغلاديش",
-        "نيبال",
-        "الهند"
+        "إنجلترا",
+        "الصين"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Taj Mahal",
-      "check": "India"
+      "source": "https://en.wikipedia.org/wiki/Compass",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Compass",
+      "check": "China"
     },
     {
-      "id": "countries-032",
-      "category": "countries",
-      "q": "ساعة بيج بن موجودة في أنهي مدينة؟",
+      "id": "objects-010",
+      "category": "objects",
+      "q": "البارود اخترعوه الأول في أنهي دولة؟",
       "options": [
-        "لندن",
-        "باريس",
-        "روما",
-        "دبلن"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Big_Ben",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Big Ben",
-      "check": "London"
-    },
-    {
-      "id": "countries-033",
-      "category": "countries",
-      "q": "تمثال الحرية في نيويورك كان هدية من أنهي دولة؟",
-      "options": [
-        "إسبانيا",
-        "فرنسا",
-        "هولندا",
-        "إنجلترا"
-      ],
-      "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Statue_of_Liberty",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Statue of Liberty",
-      "check": "France"
-    },
-    {
-      "id": "countries-034",
-      "category": "countries",
-      "q": "الكولوسيوم الأثري موجود في أنهي مدينة؟",
-      "options": [
-        "إسطنبول",
-        "أثينا",
-        "روما",
-        "قرطاج"
+        "ألمانيا",
+        "تركيا",
+        "الصين",
+        "اليابان"
       ],
       "answer": 2,
-      "source": "https://en.wikipedia.org/wiki/Colosseum",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Colosseum",
-      "check": "Rome"
+      "source": "https://en.wikipedia.org/wiki/Gunpowder",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Gunpowder",
+      "check": "China"
     },
     {
-      "id": "countries-035",
-      "category": "countries",
-      "q": "ماتشو بيتشو موجودة في أنهي دولة؟",
+      "id": "objects-011",
+      "category": "objects",
+      "q": "العجلة ظهرت أول مرة في أنهي حضارة؟",
       "options": [
-        "بوليفيا",
-        "تشيلي",
-        "المكسيك",
-        "بيرو"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Machu Picchu",
-      "check": "Peru"
-    },
-    {
-      "id": "countries-036",
-      "category": "countries",
-      "q": "إيه أكبر دولة عربية من ناحية المساحة؟",
-      "options": [
-        "السودان",
-        "السعودية",
-        "ليبيا",
-        "الجزائر"
-      ],
-      "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Algeria",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Algeria",
-      "check": "largest country in Africa"
-    },
-    {
-      "id": "countries-037",
-      "category": "countries",
-      "q": "أنهي دولة عندها أكبر عدد سكان في إفريقيا؟",
-      "options": [
-        "مصر",
-        "نيجيريا",
-        "إثيوبيا",
-        "جنوب إفريقيا"
+        "الصين",
+        "بلاد ما بين النهرين",
+        "مصر القديمة",
+        "الإغريق"
       ],
       "answer": 1,
-      "source": "https://en.wikipedia.org/wiki/Nigeria",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Nigeria",
-      "check": "most populous"
+      "source": "https://en.wikipedia.org/wiki/Wheel",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Wheel",
+      "check": "Mesopotamia"
     },
     {
-      "id": "countries-038",
-      "category": "countries",
-      "q": "إيه عملة مصر؟",
+      "id": "objects-012",
+      "category": "objects",
+      "q": "أول بلاستيك صناعي (الباكيلايت) عمله مين؟",
       "options": [
-        "الجنيه المصري",
-        "الدرهم",
-        "الريال",
-        "الدينار"
+        "ليو باكيلاند",
+        "جورج إيستمان",
+        "ألكسندر باركيس",
+        "توماس إديسون"
       ],
       "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Egyptian_pound",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Egyptian pound",
-      "check": "Egyptian pound"
+      "source": "https://en.wikipedia.org/wiki/Bakelite",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bakelite",
+      "check": "Baekeland"
     },
     {
-      "id": "countries-039",
-      "category": "countries",
-      "q": "إيه أطول نهر في أوروبا؟",
+      "id": "objects-013",
+      "category": "objects",
+      "q": "أول كمبيوتر إلكتروني رقمي للأغراض العامة (سنة ١٩٤٥) اسمه إيه؟",
       "options": [
-        "الفولجا",
-        "الراين",
-        "الدانوب",
-        "السين"
-      ],
-      "answer": 0,
-      "source": "https://en.wikipedia.org/wiki/Volga",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Volga",
-      "check": "longest"
-    },
-    {
-      "id": "countries-040",
-      "category": "countries",
-      "q": "إيه أكبر دولة في أمريكا الجنوبية؟",
-      "options": [
-        "بيرو",
-        "الأرجنتين",
-        "كولومبيا",
-        "البرازيل"
+        "آي بي إم ٧٠١",
+        "كولوسوس",
+        "يونيفاك ١",
+        "إينياك (ENIAC)"
       ],
       "answer": 3,
-      "source": "https://en.wikipedia.org/wiki/Brazil",
-      "sourceNote": "ويكيبيديا (إنجليزي) – Brazil",
-      "check": "largest"
+      "source": "https://en.wikipedia.org/wiki/ENIAC",
+      "sourceNote": "ويكيبيديا (إنجليزي) – ENIAC",
+      "check": "general-purpose"
+    },
+    {
+      "id": "objects-014",
+      "category": "objects",
+      "q": "أول موبايل تجاري (موتورولا ديناتاك) نزل سنة كام؟",
+      "options": [
+        "2000",
+        "1992",
+        "1973",
+        "1983"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Motorola_DynaTAC",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Motorola DynaTAC",
+      "check": "1983"
+    },
+    {
+      "id": "objects-015",
+      "category": "objects",
+      "q": "الطباعة بالحروف المتحركة في أوروبا بدأت مع مين؟",
+      "options": [
+        "يوهانس جوتنبرج",
+        "ليوناردو دافنشي",
+        "نيكولاس كوبرنيكوس",
+        "جاليليو جاليلي"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Printing_press",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Printing press",
+      "check": "Gutenberg"
+    },
+    {
+      "id": "objects-016",
+      "category": "objects",
+      "q": "مين أول واحد استخدم التلسكوب في الفلك؟",
+      "options": [
+        "كريستوفر كولومبوس",
+        "جاليليو جاليلي",
+        "يوهانس كبلر",
+        "إسحاق نيوتن"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Telescope",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Telescope",
+      "check": "Galileo"
+    },
+    {
+      "id": "objects-017",
+      "category": "objects",
+      "q": "مين أول واحد شاف الخلايا تحت الميكروسكوب؟",
+      "options": [
+        "لويس باستور",
+        "توماس إديسون",
+        "أنطوني فان ليفينهوك",
+        "روبرت هوك"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Microscope",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Microscope",
+      "check": "Hooke"
+    },
+    {
+      "id": "objects-018",
+      "category": "objects",
+      "q": "أول أداة لقياس الحرارة (الترموسكوب) عملها مين؟",
+      "options": [
+        "أندرس سيلسيوس",
+        "جاليليو جاليلي",
+        "إسحاق نيوتن",
+        "دانيال فهرنهايت"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Thermometer",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Thermometer",
+      "check": "Galileo"
+    },
+    {
+      "id": "objects-019",
+      "category": "objects",
+      "q": "أول بطارية كهربائية (عمود فولتا) عملها مين؟",
+      "options": [
+        "مايكل فاراداي",
+        "بنجامين فرانكلين",
+        "أليساندرو فولتا",
+        "توماس إديسون"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Alessandro_Volta",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Alessandro Volta",
+      "check": "Volta"
+    },
+    {
+      "id": "objects-020",
+      "category": "objects",
+      "q": "الإنترنت بدأ من مشروع بحثي اسمه إيه؟",
+      "options": [
+        "أربانت (ARPANET)",
+        "إنترانت",
+        "الشبكة العنكبوتية",
+        "بلوتوث"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Internet",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Internet",
+      "check": "ARPANET"
+    },
+    {
+      "id": "objects-021",
+      "category": "objects",
+      "q": "أول قمر صناعي (سبوتنيك ١) اتبعت للفضاء سنة كام؟",
+      "options": [
+        "1957",
+        "1969",
+        "1961",
+        "1950"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Sputnik 1",
+      "check": "1957"
+    },
+    {
+      "id": "objects-022",
+      "category": "objects",
+      "q": "أول ليزر اتعمل سنة ١٩٦٠ على إيد مين؟",
+      "options": [
+        "توماس إديسون",
+        "ثيودور مايمان",
+        "ألبرت أينشتاين",
+        "نيكولا تسلا"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/Laser",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Laser",
+      "check": "Maiman"
+    },
+    {
+      "id": "objects-023",
+      "category": "objects",
+      "q": "مين اللي اكتشف الأشعة السينية (X-ray)؟",
+      "options": [
+        "ماري كوري",
+        "فيلهلم رونتجن",
+        "إسحاق نيوتن",
+        "ألبرت أينشتاين"
+      ],
+      "answer": 1,
+      "source": "https://en.wikipedia.org/wiki/X-ray",
+      "sourceNote": "ويكيبيديا (إنجليزي) – X-ray",
+      "check": "Röntgen"
+    },
+    {
+      "id": "objects-024",
+      "category": "objects",
+      "q": "مين اللي عمل أول صورة فوتوغرافية دائمة؟",
+      "options": [
+        "جورج إيستمان",
+        "لويس داجير",
+        "توماس إديسون",
+        "نيسيفور نيبس"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Photography",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Photography",
+      "check": "Niépce"
+    },
+    {
+      "id": "objects-025",
+      "category": "objects",
+      "q": "أول قطر بخاري ناجح عمله مين؟",
+      "options": [
+        "كارل بنز",
+        "روبرت فولتون",
+        "جورج ستيفنسون",
+        "جيمس وات"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Steam_locomotive",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Steam locomotive",
+      "check": "Stephenson"
+    },
+    {
+      "id": "objects-026",
+      "category": "objects",
+      "q": "أول عربية بمحرك بنزين عملها مين؟",
+      "options": [
+        "رودولف ديزل",
+        "هنري فورد",
+        "جوتليب دايملر",
+        "كارل بنز"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Car",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Car",
+      "check": "Benz"
+    },
+    {
+      "id": "objects-027",
+      "category": "objects",
+      "q": "مين رسم أول تصميم لمروحية (هليكوبتر)؟",
+      "options": [
+        "ليوناردو دافنشي",
+        "إيغور سيكورسكي",
+        "توماس إديسون",
+        "الأخوان رايت"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Helicopter",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Helicopter",
+      "check": "Leonardo"
+    },
+    {
+      "id": "objects-028",
+      "category": "objects",
+      "q": "القلم الجاف اخترعه مين؟",
+      "options": [
+        "لازلو بيرو",
+        "جورج إيستمان",
+        "توماس إديسون",
+        "جون هولاند"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Ballpoint_pen",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Ballpoint pen",
+      "check": "Bíró"
+    },
+    {
+      "id": "objects-029",
+      "category": "objects",
+      "q": "مين أول واحد عمل تلفزيون إلكتروني عملي؟",
+      "options": [
+        "جون لوجي بيرد",
+        "فيليو فارنسورث",
+        "نيكولا تسلا",
+        "توماس إديسون"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Television",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Television",
+      "check": "Baird"
+    },
+    {
+      "id": "objects-030",
+      "category": "objects",
+      "q": "الميكروويف اتعمل أول مرة على إيد مين؟",
+      "options": [
+        "بيرسي سبنسر",
+        "نيكولا تسلا",
+        "توماس إديسون",
+        "جيمس وات"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Microwave_oven",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Microwave oven",
+      "check": "Spencer"
+    },
+    {
+      "id": "objects-031",
+      "category": "objects",
+      "q": "المكيف الكهربائي اخترعه مين؟",
+      "options": [
+        "توماس إديسون",
+        "نيكولا تسلا",
+        "ويليس كاريير",
+        "جورج ويستنغهاوس"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Air_conditioner",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Air conditioner",
+      "check": "Carrier"
+    },
+    {
+      "id": "objects-032",
+      "category": "objects",
+      "q": "المصعد الآمن اخترعه مين؟",
+      "options": [
+        "هنري فورد",
+        "توماس إديسون",
+        "إليشا أوتيس",
+        "ألكسندر جراهام بيل"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Elevator",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Elevator",
+      "check": "Otis"
+    },
+    {
+      "id": "objects-033",
+      "category": "objects",
+      "q": "أول مترو في العالم (مترو لندن) افتتح سنة كام؟",
+      "options": [
+        "1875",
+        "1920",
+        "1900",
+        "1863"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/London_Underground",
+      "sourceNote": "ويكيبيديا (إنجليزي) – London Underground",
+      "check": "1863"
+    },
+    {
+      "id": "objects-034",
+      "category": "objects",
+      "q": "برج إيفل اتبنى سنة كام؟",
+      "options": [
+        "1912",
+        "1900",
+        "1875",
+        "1889"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Eiffel Tower",
+      "check": "1889"
+    },
+    {
+      "id": "objects-035",
+      "category": "objects",
+      "q": "كوبري بروكلين في نيويورك افتتح سنة كام؟",
+      "options": [
+        "1883",
+        "1900",
+        "1915",
+        "1870"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Brooklyn_Bridge",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Brooklyn Bridge",
+      "check": "1883"
+    },
+    {
+      "id": "objects-036",
+      "category": "objects",
+      "q": "أطول برج في العالم (برج خليفة) موجود في أنهي مدينة؟",
+      "options": [
+        "دبي",
+        "نيويورك",
+        "شنغهاي",
+        "الرياض"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Burj_Khalifa",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Burj Khalifa",
+      "check": "tallest"
+    },
+    {
+      "id": "objects-037",
+      "category": "objects",
+      "q": "أول آيفون نزل سنة كام؟",
+      "options": [
+        "2010",
+        "2012",
+        "2005",
+        "2007"
+      ],
+      "answer": 3,
+      "source": "https://en.wikipedia.org/wiki/IPhone_(1st_generation)",
+      "sourceNote": "ويكيبيديا (إنجليزي) – IPhone (1st generation)",
+      "check": "2007"
+    },
+    {
+      "id": "objects-038",
+      "category": "objects",
+      "q": "نظام تحديد المواقع GPS بيعتمد على إيه؟",
+      "options": [
+        "أبراج اتصالات أرضية",
+        "بوصلة مغناطيسية",
+        "أقمار صناعية",
+        "خرايط مطبوعة"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/Global_Positioning_System",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Global Positioning System",
+      "check": "satellites"
+    },
+    {
+      "id": "objects-039",
+      "category": "objects",
+      "q": "اسم تقنية البلوتوث جاي من اسم مين؟",
+      "options": [
+        "ملك دنماركي قديم",
+        "مخترع أمريكي",
+        "شركة يابانية",
+        "عالم فيزياء سويدي"
+      ],
+      "answer": 0,
+      "source": "https://en.wikipedia.org/wiki/Bluetooth",
+      "sourceNote": "ويكيبيديا (إنجليزي) – Bluetooth",
+      "check": "Harald"
+    },
+    {
+      "id": "objects-040",
+      "category": "objects",
+      "q": "أول كمبيوتر شخصي من IBM نزل سنة كام؟",
+      "options": [
+        "1995",
+        "1990",
+        "1981",
+        "1975"
+      ],
+      "answer": 2,
+      "source": "https://en.wikipedia.org/wiki/IBM_PC",
+      "sourceNote": "ويكيبيديا (إنجليزي) – IBM PC",
+      "check": "1981"
     }
   ]
 }
