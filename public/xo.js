@@ -88,9 +88,15 @@
       if (state.line && state.line.includes(i)) c.classList.add('win');
     });
 
+    const solo = !!state.bot;
+    $('btn-copy').hidden = solo;
+    $('room-hint').textContent = solo
+      ? 'لعبة فردية — ضد البوت (' + state.bot.label + ')'
+      : 'ابعت الكود لخصمك';
+
     let msg = '';
     if (state.status === 'waiting') msg = 'مستنيين اللاعب التاني… ابعت الكود لخصمك';
-    else if (state.status === 'playing') msg = state.turn === state.youMark ? 'دورك' : 'دور خصمك…';
+    else if (state.status === 'playing') msg = state.turn === state.youMark ? 'دورك' : (solo ? 'البوت بيلعب…' : 'دور خصمك…');
     else if (state.status === 'won') msg = state.winner === state.youMark ? 'كسبت الجولة!' : 'خصمك كسب الجولة';
     else if (state.status === 'draw') msg = 'تعادل، محدش كسب';
     $('status').textContent = msg;
@@ -103,11 +109,11 @@
   net.on('connect', () => { $('reconnect').hidden = true; });
   net.on('disconnect', () => { if (state) $('reconnect').hidden = false; });
 
-  function join(name, code, playerId) {
+  function join(name, code, playerId, bot) {
     net.open(code);
-    net.send('xo:join', { name, code, playerId }, (res) => {
+    net.send('xo:join', { name, code, playerId, bot }, (res) => {
       if (!res || !res.ok) { session.clear(); show('screen-home'); }
-      else session.save({ code: res.code, playerId: res.playerId, name });
+      else session.save({ code: res.code, playerId: res.playerId, name, bot: bot || null });
     });
   }
 
@@ -121,6 +127,20 @@
       join(name, j.code);
     } catch (e) { toast('مش قادر أعمل أوضة، جرب تاني'); }
   };
+
+  document.querySelectorAll('.bot-btn').forEach((b) => {
+    b.addEventListener('click', async () => {
+      const name = $('input-name').value.trim();
+      if (!name) return toast('اكتب اسمك الأول');
+      b.classList.add('is-picked');
+      try {
+        const r = await fetch('/api/xo-room', { method: 'POST' });
+        const j = await r.json();
+        if (!j || !j.code) return toast('مش قادر أبدأ، جرب تاني');
+        join(name, j.code, null, b.dataset.bot);
+      } catch (e) { toast('مش قادر أبدأ، جرب تاني'); }
+    });
+  });
 
   $('btn-join').onclick = () => {
     const name = $('input-name').value.trim();
@@ -160,6 +180,6 @@
   $('btn-leave').onclick = leave;
 
   const saved = session.load();
-  if (saved && saved.code && saved.playerId) join(saved.name || 'لاعب', saved.code, saved.playerId);
+  if (saved && saved.code && saved.playerId) join(saved.name || 'لاعب', saved.code, saved.playerId, saved.bot);
   else show('screen-home');
 })();

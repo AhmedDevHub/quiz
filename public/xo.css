@@ -48,3 +48,8 @@
 }
 
 .btn[hidden] { display: none !important; }
+
+.bot-caption { margin: 2px 0 8px; text-align: center; color: var(--muted); font-size: 13px; }
+.bot-levels { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
+.bot-btn { min-height: 48px; font-size: 15px; font-weight: 700; }
+.bot-btn.is-picked { border-color: var(--accent); color: var(--accent); }

@@ -23,6 +23,72 @@ function winnerOf(b) {
   }
   return b.every((x) => x) ? { mark: null, line: null } : null;
 }
+
+// ---------------------------------------------------------------- bot
+
+const BOT_LEVELS = ['easy', 'medium', 'hard'];
+const BOT_LABEL = { easy: 'سهل', medium: 'متوسط', hard: 'صعب' };
+
+function otherMark(m) { return m === 'X' ? 'O' : 'X'; }
+function freeCells(b) { const out = []; for (let i = 0; i < 9; i++) if (!b[i]) out.push(i); return out; }
+
+function winningMoveFor(b, mark) {
+  for (const L of LINES) {
+    const vals = L.map((i) => b[i]);
+    if (vals.filter((v) => v === mark).length === 2 && vals.includes(null)) {
+      return L[vals.indexOf(null)];
+    }
+  }
+  return null;
+}
+
+function minimax(b, me, turn, depth) {
+  const r = winnerOf(b);
+  if (r && r.mark) return r.mark === me ? 10 - depth : depth - 10;
+  if (r) return 0; // board full: draw
+  const moves = freeCells(b);
+  let best = turn === me ? -Infinity : Infinity;
+  for (const i of moves) {
+    b[i] = turn;
+    const score = minimax(b, me, turn === me ? otherMark(me) : me, depth + 1);
+    b[i] = null;
+    best = turn === me ? Math.max(best, score) : Math.min(best, score);
+  }
+  return best;
+}
+
+function perfectMove(b, me) {
+  let best = -Infinity;
+  let pick = null;
+  for (const i of freeCells(b)) {
+    b[i] = me;
+    const score = minimax(b, me, otherMark(me), 1);
+    b[i] = null;
+    if (score > best) { best = score; pick = i; }
+  }
+  return pick;
+}
+
+function pickMove(b, me, level, rand = Math.random) {
+  const free = freeCells(b);
+  if (!free.length) return null;
+  const win = winningMoveFor(b, me);
+  const block = winningMoveFor(b, otherMark(me));
+
+  if (level === 'hard') return perfectMove(b, me);
+
+  if (level === 'medium') {
+    if (win !== null) return win;                          // always takes the win
+    if (rand() < 0.25) return free[Math.floor(rand() * free.length)];  // sometimes slips
+    return perfectMove(b, me);                             // otherwise plays properly
+  }
+
+  // easy: mostly random, takes an obvious win sometimes, rarely blocks
+  if (win !== null && rand() < 0.35) return win;
+  if (block !== null && rand() < 0.15) return block;
+  return free[Math.floor(rand() * free.length)];
+}
+
 function json(data, status = 200) {
   return new Response(JSON.stringify(data), {
     status, headers: { 'content-type': 'application/json; charset=utf-8', 'cache-control': 'no-store' },
@@ -56,7 +122,7 @@ export class XoRoom {
       code: r.code,
       you: playerId,
       youMark: me ? me.mark : null,
-      players: r.players.map((p) => ({ id: p.id, name: p.name, mark: p.mark, connected: p.connected, score: p.score })),
+      players: r.players.map((p) => ({ id: p.id, name: p.name, mark: p.mark, connected: p.connected, score: p.score, isBot: !!p.isBot })),
       board: r.board,
       turn: r.turn,
       status: r.status,          // waiting | playing | won | draw
@@ -65,6 +131,7 @@ export class XoRoom {
       round: r.round,
       starter: r.starter,
       lastMove: r.lastMove,
+      bot: r.bot ? { level: r.bot.level, label: BOT_LABEL[r.bot.level] } : null,
     };
   }
 
@@ -82,6 +149,7 @@ export class XoRoom {
   async schedule() {
     const r = this.room;
     const times = r ? r.players.filter((p) => !p.connected && p.graceUntil).map((p) => p.graceUntil) : [];
+    if (r && r.bot && r.status === 'playing' && r.turn === r.bot.mark && r.botAt) times.push(r.botAt);
     if (times.length) await this.storage.setAlarm(Math.min.apply(null, times));
     else await this.storage.deleteAlarm();
   }
@@ -92,6 +160,10 @@ export class XoRoom {
     const now = Date.now();
     for (const p of r.players.slice()) {
       if (!p.connected && p.graceUntil && p.graceUntil <= now) this.drop(p.id);
+    }
+    if (this.room && this.room.bot && this.room.status === 'playing' &&
+        this.room.turn === this.room.bot.mark && this.room.botAt && now >= this.room.botAt) {
+      this.botPlay();
     }
     this.broadcast();
     await this.save();
@@ -173,11 +245,17 @@ export class XoRoom {
 
     if (!this.room) {
       const playerId = newId();
+      const level = BOT_LEVELS.indexOf(d.bot) >= 0 ? d.bot : null;
+      const players = [{ id: playerId, name, mark: 'X', score: 0, connected: true, graceUntil: 0 }];
+      if (level) {
+        players.push({ id: 'bot', name: 'البوت (' + BOT_LABEL[level] + ')', mark: 'O', score: 0, connected: true, graceUntil: 0, isBot: true });
+      }
       this.room = {
         code: (this.codeHint || d.code || newCode()).toUpperCase(),
-        players: [{ id: playerId, name, mark: 'X', score: 0, connected: true, graceUntil: 0 }],
-        board: emptyBoard(), turn: 'X', status: 'waiting', winner: null, line: null,
-        round: 1, starter: 'X', lastMove: null, createdAt: Date.now(),
+        players,
+        bot: level ? { level: level, mark: 'O' } : null,
+        board: emptyBoard(), turn: 'X', status: level ? 'playing' : 'waiting', winner: null, line: null,
+        round: 1, starter: 'X', lastMove: null, botAt: 0, createdAt: Date.now(),
       };
       ws.serializeAttachment({ pid: playerId });
       this.ack(ws, id, { ok: true, code: this.room.code, playerId, mark: 'X' });
@@ -186,7 +264,7 @@ export class XoRoom {
     }
 
     const room = this.room;
-    if (room.players.length >= 2) return this.fail(ws, 'الأوضة كاملة، اللعبة دي لاعبين بس', id);
+    if (room.players.length >= 2 || room.bot) return this.fail(ws, 'الأوضة كاملة، اللعبة دي لاعبين بس', id);
     if (room.players.some((p) => p.name.trim().toLowerCase() === name.trim().toLowerCase())) {
       return this.fail(ws, 'الاسم ده موجود، اختار اسم تاني', id);
     }
@@ -198,6 +276,39 @@ export class XoRoom {
     const me = room.players.find((p) => p.id === playerId);
     this.ack(ws, id, { ok: true, code: room.code, playerId, mark: me.mark });
     this.broadcast(); await this.save(); await this.schedule();
+  }
+
+  applyMove(mark, cell) {
+    const room = this.room;
+    room.board[cell] = mark;
+    room.lastMove = cell;
+    room.botAt = 0;
+    const res = winnerOf(room.board);
+    if (res && res.mark) {
+      room.status = 'won';
+      room.winner = res.mark;
+      room.line = res.line;
+      const p = room.players.find((x) => x.mark === res.mark);
+      if (p) p.score += 1;
+    } else if (res) {
+      room.status = 'draw';
+      room.winner = null;
+      room.line = null;
+    } else {
+      room.turn = mark === 'X' ? 'O' : 'X';
+    }
+    // give the bot a human-ish pause on its turn
+    if (room.bot && room.status === 'playing' && room.turn === room.bot.mark) {
+      room.botAt = Date.now() + 650;
+    }
+  }
+
+  botPlay() {
+    const room = this.room;
+    if (!room || !room.bot || room.status !== 'playing' || room.turn !== room.bot.mark) return;
+    const cell = pickMove(room.board.slice(), room.bot.mark, room.bot.level);
+    if (cell === null || cell === undefined) return;
+    this.applyMove(room.bot.mark, cell);
   }
 
   async onMove(ws, d, id) {
@@ -212,25 +323,11 @@ export class XoRoom {
     if (!Number.isInteger(cell) || cell < 0 || cell > 8) return this.fail(ws, 'مربع غير صحيح', id);
     if (room.board[cell]) return this.fail(ws, 'المربع ده مشغول', id);
 
-    room.board[cell] = me.mark;
-    room.lastMove = cell;
-    const res = winnerOf(room.board);
-    if (res && res.mark) {
-      room.status = 'won';
-      room.winner = res.mark;
-      room.line = res.line;
-      const p = room.players.find((x) => x.mark === res.mark);
-      if (p) p.score += 1;
-    } else if (res) {
-      room.status = 'draw';
-      room.winner = null;
-      room.line = null;
-    } else {
-      room.turn = me.mark === 'X' ? 'O' : 'X';
-    }
+    this.applyMove(me.mark, cell);
     this.ack(ws, id, { ok: true });
     this.broadcast();
     await this.save();
+    await this.schedule();
   }
 
   async onAgain(ws, d, id) {
@@ -245,9 +342,11 @@ export class XoRoom {
     room.line = null;
     room.lastMove = null;
     room.turn = room.starter;
+    room.botAt = room.bot && room.turn === room.bot.mark ? Date.now() + 650 : 0;
     this.ack(ws, id, { ok: true });
     this.broadcast();
     await this.save();
+    await this.schedule();
   }
 
   async onLeave(ws, d, id) {
