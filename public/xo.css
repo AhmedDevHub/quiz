@@ -1,0 +1,50 @@
+.xo-logo { display: flex; flex-direction: row; direction: ltr; width: auto; height: auto; gap: 10px;
+  align-items: center; justify-content: center; font-size: 34px; font-weight: 900;
+  background: none; border: 0; border-radius: 0; padding: 0; }
+.xo-logo span:first-child { color: var(--accent); }
+.xo-logo span:last-child { color: var(--teal); }
+
+.xo-code-card { text-align: center; }
+.xo-code-row { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 6px; }
+.xo-code { font-size: 30px; letter-spacing: 4px; font-weight: 900; }
+.btn-mini { width: auto; padding: 8px 16px; min-height: 44px; font-size: 14px; }
+
+.xo-players { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin: 14px 0; }
+.xo-player {
+  display: flex; align-items: center; gap: 8px; padding: 12px 14px; min-height: 56px;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+}
+.xo-player.is-turn { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; }
+.xo-player.is-you .xo-name::after { content: ' (أنت)'; color: var(--muted); font-size: 12px; font-weight: 400; }
+.xo-mark { font-weight: 900; font-size: 20px; }
+.xo-player .xo-mark { color: var(--accent); }
+.xo-player:nth-child(2) .xo-mark { color: var(--teal); }
+.xo-name { flex: 1; font-weight: 700; font-size: 15px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.xo-score { font-weight: 900; color: var(--muted); }
+
+.xo-status { text-align: center; font-weight: 700; margin: 6px 0 14px; min-height: 28px; }
+
+.xo-board {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px;
+  margin: 0 auto 16px; max-width: 380px;
+}
+.xo-cell {
+  aspect-ratio: 1 / 1; min-height: 88px; border-radius: 20px; cursor: pointer;
+  background: var(--surface); border: 1px solid var(--line); color: var(--text);
+  font-family: inherit; font-size: 44px; font-weight: 900; line-height: 1;
+  display: flex; align-items: center; justify-content: center;
+  transition: transform .08s ease, background .15s ease, border-color .15s ease;
+}
+.xo-cell:active { transform: scale(.97); }
+.xo-cell.x { color: var(--accent); }
+.xo-cell.o { color: var(--teal); }
+.xo-cell.win { background: rgba(45, 212, 191, .16); border-color: var(--teal); }
+.xo-cell.dim { opacity: .55; }
+.xo-cell[disabled] { cursor: default; }
+
+@media (max-width: 380px) {
+  .xo-cell { font-size: 36px; min-height: 74px; }
+  .xo-code { font-size: 26px; }
+}
+
+.btn[hidden] { display: none !important; }

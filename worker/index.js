@@ -3,6 +3,7 @@
 // room:join, room:rejoin, room:settings, room:start, room:answer, room:again,
 // room:leave; server sends 'state' and 'app:error'; acks are request/response.
 import bank from '../data/questions.json';
+import { XoRoom, xoNewCode } from './xo.js';
 
 const MAX_PLAYERS = 10;
 const GRACE_MS = 90 * 1000;
@@ -159,6 +160,8 @@ function json(data, status = 200) {
 }
 
 // ---------------------------------------------------------------- Durable Object: one per room
+
+export { XoRoom };
 
 export class Room {
   constructor(state, env) {
@@ -616,6 +619,24 @@ export default {
         if (body.ok) return json({ code });
       }
       return json({ error: 'no free room code' }, 503);
+    }
+
+    if (url.pathname === '/api/xo-room' && request.method === 'POST') {
+      for (let attempt = 0; attempt < 6; attempt++) {
+        const code = xoNewCode();
+        const stub = env.XO.get(env.XO.idFromName('xo:' + code));
+        const res = await stub.fetch('https://room.internal/init', { method: 'POST' });
+        const body = await res.json();
+        if (body.ok) return json({ code });
+      }
+      return json({ error: 'no free room code' }, 503);
+    }
+
+    if (url.pathname === '/xo-ws') {
+      const code = String(url.searchParams.get('code') || '').trim().toUpperCase();
+      if (!code) return new Response('missing code', { status: 400 });
+      const stub = env.XO.get(env.XO.idFromName('xo:' + code));
+      return stub.fetch(request);
     }
 
     if (url.pathname === '/ws') {

@@ -128,3 +128,12 @@ npx wrangler deploy      # بعد ما تحط CLOUDFLARE_API_TOKEN أو CLOUDFLA
 - `wrangler.jsonc` فيه `new_sqlite_classes` (مطلوب للـ Durable Objects على الخطة المجانية).
 
 > **مؤجل بقرار من صاحب المشروع:** مفيش registry أو settings-schema abstraction لأنواع ألعاب تانية دلوقتي.
+
+## الصفحة الرئيسية ولعبتين
+
+`/` صفحة اختيار فيها اللعبتين:
+- **تحدي المعرفة** على `/quiz` — أسئلة جماعية لحد ١٠ لاعبين.
+- **إكس أو** على `/xo` — X و O، لاعبين بس، نفس فكرة الأوضة والكود.
+
+كل لعبة ليها Durable Object مستقل (`Room` للكويز، `XoRoom` لإكس أو)، وكل الاتصال
+شغال WebSocket على `/ws` و`/xo-ws`.

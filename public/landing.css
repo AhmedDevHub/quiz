@@ -1,0 +1,37 @@
+.landing-hero { padding-bottom: 6px; }
+.landing-hero h1 { font-size: clamp(28px, 9vw, 38px); }
+
+.game-card {
+  display: flex; align-items: center; gap: 14px; text-decoration: none; color: inherit;
+  background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 18px 16px; margin: 14px 0; min-height: 96px;
+  transition: transform .1s ease, border-color .15s ease, background .15s ease;
+}
+.game-card:active { transform: scale(.985); }
+.game-card:hover { border-color: rgba(255, 176, 32, .45); background: var(--surface-2); }
+
+.game-icon {
+  flex: 0 0 62px; width: 62px; height: 62px; border-radius: 18px;
+  display: flex; align-items: center; justify-content: center;
+  font-weight: 900; font-size: 30px; line-height: 1;
+  background: rgba(255, 176, 32, .14); color: var(--accent);
+}
+.xo-icon { direction: ltr; gap: 2px; background: rgba(45, 212, 191, .13); font-size: 24px; }
+.xo-icon span:first-child { color: var(--accent); }
+.xo-icon span:last-child { color: var(--teal); }
+
+.game-body { flex: 1; min-width: 0; }
+.game-body h2 { margin: 0 0 4px; font-size: 19px; font-weight: 900; }
+.game-body p { margin: 0 0 8px; font-size: 13.5px; line-height: 1.5; color: var(--muted); }
+.game-chip {
+  display: inline-block; font-size: 12px; font-weight: 700; color: var(--text);
+  background: rgba(255, 255, 255, .08); border: 1px solid var(--line);
+  border-radius: 999px; padding: 3px 10px;
+}
+.game-go { color: var(--muted); font-size: 26px; line-height: 1; flex: 0 0 auto; }
+
+@media (max-width: 360px) {
+  .game-icon { flex-basis: 54px; width: 54px; height: 54px; font-size: 26px; }
+  .game-body h2 { font-size: 17px; }
+  .game-body p { font-size: 12.5px; }
+}

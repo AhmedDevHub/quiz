@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="ar-EG" dir="rtl">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<meta name="theme-color" content="#0b1220" />
+<title>تحدي المعرفة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+<div class="app" id="app">
+
+  <section class="screen is-active" id="screen-home">
+    <header class="hero">
+      <div class="logo" aria-hidden="true">؟</div>
+      <h1>تحدي المعرفة</h1>
+      <p class="sub">العبوا كلكم مع بعض في نفس اللحظة</p>
+    </header>
+
+    <div class="card">
+      <label class="field">
+        <span class="label">اسمك</span>
+        <input id="input-name" type="text" maxlength="18" placeholder="مثلاً: أحمد" autocomplete="nickname" />
+      </label>
+
+      <button class="btn btn-primary" id="btn-create">اعمل أوضة جديدة</button>
+
+      <div class="divider"><span>أو</span></div>
+
+      <label class="field">
+        <span class="label">كود الأوضة</span>
+        <input id="input-code" type="text" maxlength="6" placeholder="ABC123" class="code-input" inputmode="text"
+               autocapitalize="characters" autocomplete="off" spellcheck="false" />
+      </label>
+      <button class="btn btn-ghost" id="btn-join">ادخل الأوضة</button>
+    </div>
+    <p class="foot-note">لحد ١٠ لاعبين في الأوضة</p>
+    <div class="landing-links">
+      <a class="btn btn-text" href="/xo" id="link-xo">أو العبوا إكس أو — لاعبين بس</a>
+      <a class="btn btn-text" href="/">كل الألعاب</a>
+    </div>
+  </section>
+
+  <section class="screen" id="screen-lobby">
+    <div class="room-code-card">
+      <span class="rc-label">كود الأوضة</span>
+      <div class="rc-row">
+        <strong id="room-code">------</strong>
+        <button class="copy-btn" id="btn-copy" aria-label="انسخ الكود">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"
+               stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="9" y="9" width="11" height="11" rx="2.5"></rect>
+            <path d="M6.5 15H5.5A1.5 1.5 0 0 1 4 13.5v-8A1.5 1.5 0 0 1 5.5 4h8A1.5 1.5 0 0 1 15 5.5v1"></path>
+          </svg>
+          <span id="copy-label">نسخ</span>
+        </button>
+      </div>
+      <span class="rc-hint">ابعت الكود لأصحابك عشان يدخلوا</span>
+    </div>
+
+    <div class="card">
+      <div class="card-head">
+        <h2>المقاعد</h2>
+        <span class="pill" id="players-count" dir="ltr">1 / 10</span>
+      </div>
+      <div class="seats" id="seats-grid"></div>
+    </div>
+
+    <div class="card" id="admin-panel">
+      <div class="card-head"><h2>إعدادات الجولة</h2><span class="badge">أنت الأدمن</span></div>
+
+      <div id="settings-controls"></div>
+
+      <button class="btn btn-primary" id="btn-start">ابدأ اللعبة</button>
+    </div>
+
+    <div class="card waiting-card" id="waiting-panel">
+      <svg class="wait-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"
+           stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <circle cx="12" cy="12" r="9"></circle><path d="M12 7.5V12l3 2"></path>
+      </svg>
+      <p>مستنيين الأدمن يظبط الإعدادات ويبدأ</p>
+      <p class="muted" id="waiting-settings"></p>
+    </div>
+
+    <button class="btn btn-text" id="btn-leave-lobby">اسيب الأوضة</button>
+  </section>
+
+  <section class="screen" id="screen-game">
+    <div class="game-top">
+      <span class="q-counter" id="q-counter">سؤال 1 من 10</span>
+      <span class="cat-badge" id="q-category">أفلام</span>
+    </div>
+
+    <div class="timer">
+      <div class="timer-bar"><i id="timer-fill"></i></div>
+      <span class="timer-num" id="timer-num">20</span>
+    </div>
+
+    <div class="question-card">
+      <h2 id="question-text">…</h2>
+    </div>
+
+    <div class="options" id="options"></div>
+
+    <div class="verdict" id="verdict">
+      <div class="verdict-main" id="verdict-main"></div>
+      <div class="verdict-sub" id="verdict-sub"></div>
+    </div>
+
+    <div class="card scoreboard" id="scoreboard">
+      <div class="card-head"><h2>النتايج</h2><span class="pill" id="answered-count" dir="ltr"></span></div>
+      <ul class="scores" id="scores-list"></ul>
+    </div>
+  </section>
+
+  <section class="screen" id="screen-end">
+    <div class="hero end-hero">
+      <div class="logo" aria-hidden="true">؟</div>
+      <h1>خلصت اللعبة</h1>
+      <p class="sub" id="end-sub">الترتيب النهائي</p>
+    </div>
+    <div class="card">
+      <ul class="scores final" id="final-list"></ul>
+    </div>
+    <button class="btn btn-primary" id="btn-again">العب تاني</button>
+    <p class="muted center" id="again-hint"></p>
+    <button class="btn btn-text" id="btn-leave-end">اسيب الأوضة</button>
+  </section>
+
+</div>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<div class="notice" id="notice" role="status" aria-live="polite"></div>
+<div class="reconnect" id="reconnect" hidden>بنحاول نوصل تاني…</div>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/app.js"></script>
+</body>
+</html>
