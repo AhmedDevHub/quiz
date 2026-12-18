@@ -135,6 +135,7 @@ function publicState(room, playerId) {
     index: room.index,
     total: room.questions.length,
     seconds: room.settings.seconds,
+    questionAt: room.questionAt || 0,
     endsAt: room.endsAt,
     answeredCount: Object.keys(answered).length,
     question: q
@@ -276,7 +277,8 @@ export class Room {
     room.lastRound = null;
     room.phase = 'question';
     room.closeAt = 0;
-    room.endsAt = Date.now() + room.settings.seconds * 1000;
+    room.questionAt = Date.now();                    // the server instant this question is current
+    room.endsAt = room.questionAt + room.settings.seconds * 1000;
     this.broadcast();
   }
 

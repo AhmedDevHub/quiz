@@ -412,6 +412,8 @@
 
   // ---------------------------------------------------------------- socket
 
+  let renderTimer = null;
+
   socket.on('state', (s) => {
     if (typeof s.now === 'number') offset = s.now - Date.now();
     const prev = state;
@@ -421,12 +423,26 @@
       notice(s.you === s.adminId ? 'بقيت أدمن الأوضة' : 'الأدمن خرج، فيه أدمن جديد');
     }
 
+    // السؤال بيظهر في ميعاد السيرفر مش في لحظة وصول الرسالة، وساعة الجهاز
+    // لو غلط مالهاش تأثير لأن offset بيصلّح الفرق مع ساعة السيرفر.
+    function showPlaying() {
+      if (state !== s) return;
+      if (prev && prev.index !== s.index) picked = null;
+      renderGame();
+    }
+
     if (s.status === 'lobby') {
       builtRound = -1;
       renderLobby();
     } else if (s.status === 'playing') {
-      if (prev && prev.index !== s.index) picked = null;
-      renderGame();
+      if (renderTimer) { clearTimeout(renderTimer); renderTimer = null; }
+      const due = Number(s.questionAt) || 0;
+      const delay = due ? due - (Date.now() + offset) : 0;
+      if (s.phase === 'question' && delay > 20) {
+        renderTimer = setTimeout(() => { renderTimer = null; showPlaying(); }, delay);
+      } else {
+        showPlaying();
+      }
     } else if (s.status === 'ended') {
       renderEnd();
     }
